@@ -11,9 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-@id	language.name	मराठी
 
-	Paste	पेस्ट करा
 	Paste Values	मूल्ये पेस्ट करा
 	Paste Formulas	सूत्रे पेस्ट करा
 	Paste Formatting	स्वरूपण पेस्ट करा
@@ -24,35 +22,20 @@
 	Insert Copied Cells…	कॉपी केलेले सेल घाला…
 	Insert Cut Cells	कापलेले सेल घाला
 	Insert Paste	घालून पेस्ट करा
-	Cut	कापा
-	Copy	कॉपी करा
 	Format Painter (double-click to keep it on)	स्वरूप पेंटर (चालू ठेवण्यासाठी डबल-क्लिक करा)
-	Bold	ठळक
-	Italic	तिरपे
 	Double Underline	दुहेरी अधोरेखित
-	Strikethrough	खोडरेषा
-	Underline	अधोरेखित
-	Increase Font Size	फॉन्ट आकार वाढवा
-	Decrease Font Size	फॉन्ट आकार कमी करा
 	Wrap Text	मजकूर गुंडाळा
 	Merge & Center	विलीन करा व मध्यभागी ठेवा
-	Merge Cells	सेल विलीन करा
 	Merge Across	आडवे विलीन करा
 	Unmerge Cells	सेल वेगळे करा
 	Fill Color	भरण रंग
 	Font Color	फॉन्ट रंग
-	Borders	किनारी
 	Top\nAlign	वर\nसंरेखित करा
 	Middle\nAlign	मध्ये\nसंरेखित करा
 	Bottom\nAlign	खाली\nसंरेखित करा
-	Left	डावीकडे
-	Right	उजवीकडे
-	Center	मध्यभागी
-	Horizontal	आडवे
 	Vertical Text	उभा मजकूर
 	Decrease Indent	इंडेंट कमी करा
 	Increase Indent	इंडेंट वाढवा
-	Orientation	दिशा
 Page Layout	Orientation	पृष्ठाची दिशा
 	Angle Counterclockwise	घड्याळाच्या उलट दिशेने कोन
 	Angle Clockwise	घड्याळाच्या दिशेने कोन
@@ -71,10 +54,7 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Format Cells…	सेल स्वरूपित करा…
 	Format Cell Alignment…	सेलचे संरेखन स्वरूपित करा…
 	Format\nPane	स्वरूपण\nउपखंड
-	Format	स्वरूप
-	Insert	घाला
 	Insert Cells…	सेल घाला…
-	Delete	हटवा
 	Delete Cells…	सेल हटवा…
 	Insert Sheet Rows	पत्रकात पंक्ती घाला
 	Insert Sheet Columns	पत्रकात स्तंभ घाला
@@ -90,8 +70,6 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Hide Columns	स्तंभ लपवा
 	Unhide Columns	स्तंभ दाखवा
 	Lock Cell	सेल लॉक करा
-	Clear	साफ करा
-	Clear All	सर्व साफ करा
 	Clear Formats	स्वरूपे साफ करा
 	Clear Contents	आशय साफ करा
 	Clear Comments and Notes	टिप्पण्या आणि नोंदी साफ करा
@@ -99,39 +77,29 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	AutoSum	स्वयं बेरीज
 	Flash\nFill	फ्लॅश\nभरण
 	Flash Fill	फ्लॅश भरण
-	Fill	भरा
 	Clear Print Area	मुद्रण क्षेत्र साफ करा
 	Find &\nSelect	शोधा आणि\nनिवडा
-	Find…	शोधा…
 	Replace…	बदला…
 	Go To…	येथे जा…
 	Go To Special…	विशेष ठिकाणी जा…
 	PivotTable	PivotTable
 	Recommended\nCharts	शिफारस केलेले\nचार्ट
-	Table	सारणी
 	Pictures	चित्रे
-	Shapes	आकृत्या
 	Icons	आयकॉन
 	Text\nBox	मजकूर\nचौकट
-	Comment	टिप्पणी
 	New\nComment	नवीन\nटिप्पणी
 	New Note	नवीन नोंद
 	Show/Hide Note	नोंद दाखवा/लपवा
 	Header &\nFooter	शीर्षलेख आणि\nतळटीप
 	Text to\nColumns	मजकुरातून\nस्तंभ
-	Link	दुवा
-	Symbol	चिन्ह
 	Sparklines	स्पार्कलाइन
 	Checkbox	चेकबॉक्स
 	Insert checkboxes in the selected cells	निवडलेल्या सेलमध्ये चेकबॉक्स घाला
 	Header & Footer	शीर्षलेख आणि तळटीप
 	Draw with ink	शाईने रेखाटा
-	Eraser	खोडरबर
 	Ink to\nShape	शाईपासून\nआकृती
 	Select\nObjects	ऑब्जेक्ट\nनिवडा
 	Themes	थीम
-	Margins	समास
-	Size	आकार
 	Print\nArea	मुद्रण\nक्षेत्र
 	Set Print Area	मुद्रण क्षेत्र सेट करा
 	Breaks	खंड
@@ -143,9 +111,6 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Sheet Right-to-Left	पत्रक उजवीकडून-डावीकडे
 	Narrow	अरुंद
 	Wide	रुंद
-	Normal	सामान्य
-	Portrait	उभे
-	Landscape	आडवे
 	Custom Margins…	सानुकूल समास…
 	Insert\nFunction	फंक्शन\nघाला
 	Name\nManager	नाव\nव्यवस्थापक
@@ -162,15 +127,12 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Calculation\nOptions	गणना\nपर्याय
 	Calculate Now	आता गणना करा
 	Calculate Sheet	पत्रकाची गणना करा
-	Automatic	स्वयंचलित
 	Automatic Except for Data Tables	डेटा सारण्या वगळता स्वयंचलित
 	Manual	स्वहस्ते
 	Sort &\nFilter	क्रमवारी आणि\nफिल्टर
-	Sort	क्रमवारी लावा
 	Sort A to Z	A ते Z क्रमवारी
 	Sort Z to A	Z ते A क्रमवारी
 	Custom Sort…	सानुकूल क्रमवारी…
-	Filter	फिल्टर
 	Reapply	पुन्हा लागू करा
 	Get Data\n(Text/CSV)	डेटा मिळवा\n(मजकूर/CSV)
 	Remove\nDuplicates	डुप्लिकेट\nकाढा
@@ -179,8 +141,6 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Data Validation…	डेटा वैधता…
 	Circle Invalid Data	अवैध डेटावर वर्तुळ काढा
 	Clear Validation	वैधता नियम साफ करा
-	Group	गट करा
-	Ungroup	गट रद्द करा
 	Show Detail	तपशील दाखवा
 	Hide Detail	तपशील लपवा
 	Subtotal	उपबेरीज
@@ -192,12 +152,9 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Scenario Manager…	परिस्थिती व्यवस्थापक…
 	Goal Seek…	लक्ष्य शोध…
 	Forecast\nSheet	अंदाज\nपत्रक
-	Spelling	शुद्धलेखन
 	Check\nAccessibility	सुलभता\nतपासा
 	Threaded Comments	थ्रेडेड टिप्पण्या
 	Show\nComments	टिप्पण्या\nदाखवा
-	Previous	मागील
-	Next	पुढील
 	Previous Comment	मागील टिप्पणी
 	Next Comment	पुढील टिप्पणी
 	Show All Notes	सर्व नोंदी दाखवा
@@ -207,14 +164,12 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Allow Edit Ranges	श्रेणी संपादनास परवानगी द्या
 	Unprotect\nSheet	पत्रकाचे संरक्षण\nकाढा
 	Protect Sheet…	पत्रक संरक्षित करा…
-	Comments	टिप्पण्या
 	Notes	नोंदी
 	Page Break\nPreview	पृष्ठ खंड\nपूर्वावलोकन
 	Page\nLayout	पृष्ठ\nमांडणी
 	Formula Bar	सूत्र पट्टी
 	Gridlines	ग्रिडरेषा
 	Headings	शीर्षके
-	Zoom	झूम
 	100%	100%
 	Zoom to\nSelection	निवडीपर्यंत\nझूम करा
 	Freeze\nPanes	उपखंड\nगोठवा
@@ -226,19 +181,13 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Display theme	प्रदर्शन थीम
 	Animations	ॲनिमेशन
 	Glide the selection outline to the cell you move to instead of jumping there	निवडीची चौकट थेट उडी न मारता तुम्ही जाता त्या सेलपर्यंत सहज सरकवा
-	System	सिस्टम
-	Light	फिकट
-	Dark	गडद
-	Interface language	इंटरफेस भाषा
 	Interface size	इंटरफेस आकार
-	Auto	आपोआप
 	Drag to freeze columns	स्तंभ गोठवण्यासाठी ओढा
 	Drag to freeze rows	पंक्ती गोठवण्यासाठी ओढा
 	Command\nPalette	आदेश\nपॅलेट
 	Agent\nControl	एजंट\nनियंत्रण
 	Action\nJournal	क्रियांची\nरोजनिशी
 	About\nGridCraft	GridCraft\nबद्दल
-	Share	शेअर करा
 	Add Chart\nElement	चार्ट घटक\nजोडा
 	Change\nChart Type	चार्ट प्रकार\nबदला
 	Switch\nRow/Column	पंक्ती/स्तंभ\nअदलाबदल
@@ -267,45 +216,25 @@ Page Layout	Orientation	पृष्ठाची दिशा
 	Data Bars	डेटा बार
 	Color Scales	रंग श्रेणी
 	Icon Sets	आयकॉन संच
-	Home	मुख्यपृष्ठ
-	Draw	रेखाटा
 	Page Layout	पृष्ठ मांडणी
 	Formulas	सूत्रे
-	Data	डेटा
-	Review	पुनरावलोकन
-	View	दृश्य
-	Automate	स्वयंचलन
 	Table Design	सारणी डिझाइन
 	Chart Design	चार्ट डिझाइन
-	Ready	तयार
-	Enter	प्रविष्ट करा
-	Edit	संपादन
 	Point	निर्देशन
-	Calculate	गणना करा
 	Select destination and press Enter or choose Paste	गंतव्य निवडा आणि Enter दाबा किंवा पेस्ट निवडा
-	General	सर्वसाधारण
-	Number	संख्या
 	Currency	चलन
 	Accounting	लेखा
-	Date	दिनांक
-	Time	वेळ
-	Percentage	टक्केवारी
 	Fraction	अपूर्णांक
 	Scientific	वैज्ञानिक
-	Text	मजकूर
-	Special	विशेष
-	Custom	सानुकूल
 	Short Date	संक्षिप्त दिनांक
 	Long Date	दीर्घ दिनांक
 	More Number Formats…	अधिक संख्या स्वरूपे…
 	Financial	आर्थिक
 	Logical	तार्किक
 Sheet Options	View	पाहा
-	Print	मुद्रित करा
 	Click to add data	डेटा जोडण्यासाठी क्लिक करा
 	Add header	शीर्षलेख जोडा
 	Add footer	तळटीप जोडा
-	(none)	(काहीही नाही)
 	Header	शीर्षलेख
 	Footer	तळटीप
 	Page\nNumber	पृष्ठ\nक्रमांक
@@ -320,50 +249,27 @@ Sheet Options	View	पाहा
 	Page Number	पृष्ठ क्रमांक
 	Number of Pages	पृष्ठांची संख्या
 	Current Date	सध्याचा दिनांक
-	Current Time	सध्याची वेळ
 	File Path	फाइल मार्ग
-	File Name	फाइल नाव
 	Sheet Name	पत्रक नाव
 	Go to Header	शीर्षलेखावर जा
 	Different First Page	पहिले पृष्ठ वेगळे
 	Different Odd & Even Pages	विषम आणि सम पृष्ठे वेगळी
 	Go to Footer	तळटीपेवर जा
-	Ruler	मोजपट्टी
-	File	फाइल
 	Back	मागे
-	New	नवीन
-	Open	उघडा
-	Info	माहिती
-	Save	जतन करा
-	Save As	म्हणून जतन करा
-	Export	निर्यात करा
-	Close	बंद करा
-	Options	पर्याय
 	Blank workbook	रिक्त कार्यपुस्तिका
-	Recent	अलीकडील
 	No recent workbooks yet.	अद्याप कोणतीही अलीकडील कार्यपुस्तिका नाही.
 	More workbooks	अधिक कार्यपुस्तिका
-	Browse…	ब्राउझ करा…
 	Not saved yet	अद्याप जतन केलेली नाही
-	Location	स्थान
 	Sheets	पत्रके
 	Protect Workbook	कार्यपुस्तिका संरक्षित करा
 	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	पत्रकांची रचना लॉक आहे: पत्रके जोडता, हलवता किंवा हटवता येत नाहीत आणि त्यांची नावे बदलता येत नाहीत.
 	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	पत्रके जोडता, हलवता किंवा हटवता येऊ नयेत आणि त्यांची नावे बदलता येऊ नयेत यासाठी पत्रकांची रचना लॉक करा.
-	Properties	गुणधर्म
-	Title	शीर्षक
-	Subject	विषय
-	Author	लेखक
-	Company	कंपनी
-	Keywords	कीवर्ड
-	Description	वर्णन
 	No workbook is open.	कोणतीही कार्यपुस्तिका उघडलेली नाही.
 	Save as type	फाइल प्रकार
 	Excel Workbook (*.xlsx)	Excel कार्यपुस्तिका (*.xlsx)
 	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (स्वल्पविरामाने विभक्त) (*.csv)
 	Web Page (*.html)	वेब पृष्ठ (*.html)
 	PDF (*.pdf)	PDF (*.pdf)
-	Download	डाउनलोड करा
 	A CSV file, web page or PDF is a copy: the workbook keeps its own file.	CSV फाइल, वेब पृष्ठ किंवा PDF ही फक्त प्रत असते: कार्यपुस्तिकेची स्वतःची फाइल तशीच राहते.
 	Save the workbook under another name or in another folder.	कार्यपुस्तिका दुसऱ्या नावाने किंवा दुसऱ्या फोल्डरमध्ये जतन करा.
 	Print Active Sheets	सक्रिय पत्रके मुद्रित करा
@@ -394,12 +300,8 @@ Options	Save	जतन
 	Bottom Margin	खालचा समास
 	Header Margin	शीर्षलेख समास
 	Footer Margin	तळटीप समास
-	Modified	शेवटचा बदल
-	Not available	उपलब्ध नाही
 	Just now	आत्ताच
 	Yesterday	काल
-	{n} min ago	{n} मिनिटांपूर्वी
-	{n} h ago	{n} तासांपूर्वी
 	{n} days ago	{n} दिवसांपूर्वी
 	{n} weeks ago	{n} आठवड्यांपूर्वी
 	{n} months ago	{n} महिन्यांपूर्वी
@@ -426,7 +328,6 @@ Header Menu	Insert	घाला
 	Python Mode	Python मोड
 	Name Box	नाव चौकट
 	Cell Editor	सेल संपादक
-	Font Size	फॉन्ट आकार
 	First slice angle	पहिल्या भागाचा कोन
 	Doughnut hole size	डोनटच्या छिद्राचा आकार
 	Pareto	पॅरेटो
@@ -435,16 +336,9 @@ Header Menu	Insert	घाला
 	Print What	काय मुद्रित करायचे
 	Scale with Document	दस्तऐवजाच्या प्रमाणात आकार बदला
 	Align with Page Margins	पृष्ठ समासांशी संरेखित करा
-	Minimize	लहान करा
-	Maximize	मोठे करा
 	Restore Down	पूर्वीच्या आकारात आणा
-	Exit	बाहेर पडा
 	More entries not shown	आणखी नोंदी दाखवलेल्या नाहीत
 	Print Selection	निवड मुद्रित करा
-	OK	ठीक आहे
-	Cancel	रद्द करा
-	Don't Save	जतन करू नका
-	Open…	उघडा…
 	Show password	पासवर्ड दाखवा
 	Start a new workbook	नवीन कार्यपुस्तिका सुरू करा
 	Household Budget	घरगुती अंदाजपत्रक
@@ -466,9 +360,7 @@ Header Menu	Insert	घाला
 	Protect Structure and Windows	रचना आणि विंडो संरक्षित करा
 	Unprotect Workbook	कार्यपुस्तिकेचे संरक्षण काढा
 	Unprotect Sheet	पत्रकाचे संरक्षण काढा
-	Password	पासवर्ड
 	Unhide	दाखवा
-	Paste Special	विशेष पेस्ट
 	Series	मालिका
 	New Comment	नवीन टिप्पणी
 	Insert Hyperlink	हायपरलिंक घाला
@@ -497,12 +389,10 @@ Header Menu	Insert	घाला
 	Action Journal	क्रियांची रोजनिशी
 	Macros	मॅक्रो
 	Workbook Statistics	कार्यपुस्तिकेची आकडेवारी
-	Accessibility	सुलभता
 	Chart Title	चार्ट शीर्षक
 	Place Picture in Cell	चित्र सेलमध्ये ठेवा
 	Place Picture over Cells	चित्र सेलवर ठेवा
 	Pick From List	सूचीतून निवडा
-	Save a Copy	प्रत जतन करा
 	Save Changes?	बदल जतन करायचे का?
 	Shift cells right	सेल उजवीकडे सरकवा
 	Shift cells down	सेल खाली सरकवा
@@ -513,7 +403,6 @@ Header Menu	Insert	घाला
 	Row height (pixels):	पंक्तीची उंची (पिक्सेल):
 	Column width (characters):	स्तंभाची रुंदी (वर्ण):
 	Standard column width (pixels):	स्तंभाची प्रमाणित रुंदी (पिक्सेल):
-	Name:	नाव:
 	Before sheet (position, 0 = first):	या पत्रकाआधी (स्थान, 0 = पहिले):
 	Create a copy	प्रत तयार करा
 	Sheets: {sheets}	पत्रके: {sheets}
@@ -531,7 +420,6 @@ Header Menu	Insert	घाला
 	No ranges yet.	अद्याप कोणत्याही श्रेणी नाहीत.
 	Ranges that stay editable when the sheet is protected:	पत्रक संरक्षित असतानाही संपादित करता येणाऱ्या श्रेणी:
 	Action	क्रिया
-	Modify	बदल करा
 	Unlock with password	पासवर्डने अनलॉक करा
 	Title:	शीर्षक:
 	Refers to cells:	संदर्भित सेल:
@@ -541,7 +429,6 @@ Header Menu	Insert	घाला
 	'{file}' is protected.	'{file}' संरक्षित आहे.
 	Unhide sheet:	पत्रक दाखवा:
 	Hidden: {sheets}	लपवलेली: {sheets}
-	All	सर्व
 	Formulas (F)	सूत्रे (F)
 	Values (V)	मूल्ये (V)
 	Formats (T)	स्वरूपे (T)
@@ -552,18 +439,11 @@ Header Menu	Insert	घाला
 	Formulas and number formats	सूत्रे आणि संख्या स्वरूपे
 	Values and number formats	मूल्ये आणि संख्या स्वरूपे
 	Operation	गणिती क्रिया
-	Add	जोडा
 Paste Special	Add	बेरीज करा
-	Subtract	वजाबाकी करा
-	Multiply	गुणाकार करा
-	Divide	भागाकार करा
 	Skip blanks	रिक्त सेल वगळा
 	Transpose (E)	पंक्ती-स्तंभ आलटापालट (E)
 	Series in	मालिका कशात
-	Columns	स्तंभ
 	Rows	पंक्ती
-	Type	प्रकार
-	Linear	रेषीय
 	Growth	वाढ
 	Date unit	दिनांक एकक
 	Day	दिवस
@@ -590,14 +470,12 @@ Paste Special	Add	बेरीज करा
 	Page order	पृष्ठ क्रम
 	Down, then over	आधी खाली, मग बाजूला
 	Over, then down	आधी बाजूला, मग खाली
-	Tab	टॅब
 	Semicolon	अर्धविराम
 	Comma	स्वल्पविराम
 Text to Columns	Comma	स्वल्पविराम
 	Space	रिक्त जागा
 	Other:	इतर:
 	Treat consecutive delimiters as one	सलग विभाजक चिन्हे एकच माना
-	Destination:	गंतव्य:
 	My data has headers	माझ्या डेटाला शीर्षके आहेत
 	Columns (blank = all, e.g. A,C):	स्तंभ (रिक्त = सर्व, उदा. A,C):
 	Timeline range (blank: first column of the selection):	कालरेषा श्रेणी (रिक्त: निवडीचा पहिला स्तंभ):
@@ -606,14 +484,11 @@ Text to Columns	Comma	स्वल्पविराम
 	Confidence level (%):	विश्वास पातळी (%):
 	Seasonality (auto, 0 for none, or a season length):	हंगामीपणा (auto, नसल्यास 0, किंवा हंगामाची लांबी):
 	Fill missing points using	गहाळ बिंदू असे भरा
-	Interpolation	अंतर्वेशन
 	Zeros	शून्ये
 	Aggregate duplicates using	डुप्लिकेट असे एकत्रित करा
-	Average	सरासरी
 	Count	मोजणी
 	CountA	मोजणी (CountA)
 	Max	कमाल
-	Median	मध्यक
 	Min	किमान
 	Sum	बेरीज
 	Product	गुणाकार
@@ -624,7 +499,6 @@ Text to Columns	Comma	स्वल्पविराम
 	At each change in (column letter):	यातील प्रत्येक बदलावर (स्तंभाचे अक्षर):
 	Use function	फंक्शन वापरा
 	Add subtotal to (columns, e.g. C,D):	यात उपबेरीज जोडा (स्तंभ, उदा. C,D):
-	Magnification	विशालन
 	Custom (%):	सानुकूल (%):
 	Scope (Workbook or sheet name):	व्याप्ती (Workbook किंवा पत्रकाचे नाव):
 	Comment:	टिप्पणी:
@@ -633,7 +507,6 @@ Text to Columns	Comma	स्वल्पविराम
 	Any value	कोणतेही मूल्य
 	Whole number	पूर्णांक
 	Decimal	दशांश
-	List	सूची
 	Text length	मजकुराची लांबी
 	between	यांच्या दरम्यान
 	not between	यांच्या दरम्यान नाही
@@ -649,8 +522,6 @@ Text to Columns	Comma	स्वल्पविराम
 	In-cell dropdown	सेलमधील ड्रॉपडाउन
 	Input message:	इनपुट संदेश:
 	Error style	त्रुटी शैली
-	Stop	थांबवा
-	Warning	इशारा
 	Information	माहिती
 	Error message:	त्रुटी संदेश:
 	Format cells that are (value):	असे मूल्य असलेले सेल स्वरूपित करा:
@@ -675,7 +546,6 @@ Text to Columns	Comma	स्वल्पविराम
 	Red Text	लाल मजकूर
 	Red Border	लाल किनार
 	Formula:	सूत्र:
-	Select	निवडा
 	Blanks	रिक्त सेल
 	Errors	त्रुटी
 	Numbers	संख्या
@@ -691,43 +561,25 @@ Text to Columns	Comma	स्वल्पविराम
 	Description (optional):	वर्णन (ऐच्छिक):
 	Fits inside the selected cell and moves with its content.	निवडलेल्या सेलमध्ये बसते आणि त्याच्या आशयासोबत हलते.
 	Choose a PNG or JPEG no larger than 16 MB.	16 MB पेक्षा मोठी नसलेली PNG किंवा JPEG फाइल निवडा.
-	About	बद्दल
-	Contributors	योगदानकर्ते
-	Models	मॉडेल्स
-	Version {version}	आवृत्ती {version}
-	Join the ArtCraft Discord	ArtCraft Discord मध्ये सामील व्हा
 	This workbook has no scripts or macros.	या कार्यपुस्तिकेत स्क्रिप्ट किंवा मॅक्रो नाहीत.
 	(unnamed)	(अनामित)
 	— VBA project (preserved, not run)	— VBA प्रकल्प (जपून ठेवला आहे, चालवला जात नाही)
 	— 1 step	— 1 पायरी
 	— {steps} steps	— {steps} पायऱ्या
-	Alignment	संरेखन
-	Font	फॉन्ट
-	Border	किनार
 Format Cells	Fill	भरण
 	Protection	संरक्षण
-	Category:	वर्ग:
 	Sample	नमुना
 	Type (custom format code):	प्रकार (सानुकूल स्वरूप कोड):
-	Vertical	उभे
-	Justify	दोन्ही बाजूंना समान
 	Center Across Selection	निवडीच्या मध्यभागी
 	Distributed	समान विभागलेले
-	Top	वर
-	Bottom	खाली
 	Indent	इंडेंट
 	Orientation (degrees)	दिशा (अंश)
 	Wrap text	मजकूर गुंडाळा
 	Shrink to fit	बसण्यासाठी लहान करा
-	None	काहीही नाही
 	Single	एकेरी
 	Double	दुहेरी
 	Single Accounting	एकेरी लेखा
 	Double Accounting	दुहेरी लेखा
-	Superscript	सुपरस्क्रिप्ट
-	Subscript	सबस्क्रिप्ट
-	Color:	रंग:
-	Outline	बाह्यरेखा
 	Diagonal ↘	कर्णरेषा ↘
 	Diagonal ↗	कर्णरेषा ↗
 	none	काहीही नाही
@@ -738,8 +590,6 @@ Format Cells	Fill	भरण
 	dotted	ठिपक्यांची रेषा
 	double	दुहेरी
 	Background Color:	पार्श्वभूमीचा रंग:
-	Locked	लॉक केलेले
-	Hidden	लपवलेले
 	Search:	शोधा:
 	e.g. lookup, average, date	उदा. lookup, average, date
 	Date & Time	दिनांक आणि वेळ
@@ -748,11 +598,8 @@ Format Cells	Fill	भरण
 	Statistical	सांख्यिकीय
 	Engineering	अभियांत्रिकी
 	Database	डेटाबेस
-	Compatibility	सुसंगतता
-	Web	वेब
 	Cube	क्यूब
 	Add-in and Automation	ॲड-इन आणि स्वयंचलन
-	Find	शोधा
 	Replace	बदला
 	Find what:	काय शोधायचे:
 	Replace with:	याने बदला:
@@ -761,13 +608,11 @@ Format Cells	Fill	भरण
 	Within workbook	संपूर्ण कार्यपुस्तिकेत
 	Replace All	सर्व बदला
 	Find All	सर्व शोधा
-	Find Next	पुढील शोधा
 	All done. We made {count} replacements.	पूर्ण झाले. बदललेल्या ठिकाणांची संख्या: {count}.
 	{count} cell(s) found	सापडलेले सेल: {count}
 	Reference:	संदर्भ:
 	Special…	विशेष…
 	My list has headers	माझ्या सूचीला शीर्षके आहेत
-	Sort by	यानुसार क्रमवारी
 	Then by	त्यानंतर यानुसार
 	Cell Values	सेल मूल्ये
 	Cell Color	सेलचा रंग
@@ -776,8 +621,6 @@ Format Cells	Fill	भरण
 	Add Level	स्तर जोडा
 	Delete Level	स्तर हटवा
 	Copy Level	स्तर कॉपी करा
-	Move Up	वर हलवा
-	Move Down	खाली हलवा
 	Order	क्रम
 	Sort On	क्रमवारीचा आधार
 Sort	Column	स्तंभ
@@ -786,10 +629,6 @@ Sort	Column	स्तंभ
 	Largest to Smallest	मोठे ते लहान
 	Close the Sort dialog before switching or changing worksheets.	पत्रक बदलण्यापूर्वी किंवा त्यात बदल करण्यापूर्वी क्रमवारी संवाद बंद करा.
 	Return to the original worksheet to sort, or cancel.	क्रमवारी लावण्यासाठी मूळ पत्रकावर परत जा किंवा रद्द करा.
-	New…	नवीन…
-	Edit…	संपादित करा…
-	Name	नाव
-	Value	मूल्य
 	Refers To	संदर्भ
 	Scope	व्याप्ती
 	Workbook	कार्यपुस्तिका
@@ -802,20 +641,17 @@ Sort	Column	स्तंभ
 	Clustered Bar	गटबद्ध बार
 	Stacked Bar	रचित बार
 	100% Stacked Bar	100% रचित बार
-	Line	रेषा
 	Line with Markers	बिंदुचिन्हांसह रेषा
 	Stacked Line	रचित रेषा
 	100% Stacked Line	100% रचित रेषा
 	100% Stacked Line with Markers	बिंदुचिन्हांसह 100% रचित रेषा
 	Pie	वृत्तालेख
 	Doughnut	डोनट
-	Area	क्षेत्र
 	Stacked Area	रचित क्षेत्र
 	100% Stacked Area	100% रचित क्षेत्र
 	Scatter	स्कॅटर
 	Scatter with Lines	रेषांसह स्कॅटर
 	Radar	रडार
-	Histogram	हिस्टोग्राम
 	Waterfall	वॉटरफॉल
 	Funnel	फनेल
 	Combo	संयुक्त
@@ -823,7 +659,6 @@ Sort	Column	स्तंभ
 	Legend Entries (Series)	संकेतसूचीतील नोंदी (मालिका)
 	Series{n}	मालिका{n}
 	Keep	ठेवा
-	Remove	काढा
 	Horizontal (Category) Axis Labels:	आडव्या (वर्ग) अक्षाची लेबले:
 	There are no conditional formatting rules on this sheet.	या पत्रकावर सशर्त स्वरूपणाचे नियम नाहीत.
 	applies to	येथे लागू
@@ -888,13 +723,8 @@ Sort	Column	स्तंभ
 	Suggestions:	सूचना:
 	(No suggestions)	(सूचना नाहीत)
 	Ignore Once	एकदा दुर्लक्ष करा
-	Add to Dictionary	शब्दकोशात जोडा
-	Change	बदला
-	Change All	सर्व बदला
 	$ English (United States)	$ इंग्रजी (युनायटेड स्टेट्स)
 	Add Chart Element	चार्ट घटक जोडा
-	Align Left	डावीकडे संरेखित करा
-	Align Right	उजवीकडे संरेखित करा
 	Bottom Align	खाली संरेखित करा
 	Calculate Now (F9)	आता गणना करा (F9)
 	Calculate Sheet (⇧F9)	पत्रकाची गणना करा (⇧F9)
@@ -912,9 +742,6 @@ Sort	Column	स्तंभ
 	Delete Comment	टिप्पणी हटवा
 	Delete Sheet	पत्रक हटवा
 	Delete chart	चार्ट हटवा
-	Delete…	हटवा…
-	Dismiss	बंद करा
-	Down	खाली
 	Edit chart title	चार्ट शीर्षक संपादित करा
 	Erase ink strokes	शाईच्या रेघा खोडा
 	Every command run in this session (replayable)	या सत्रात चालवलेला प्रत्येक आदेश (पुन्हा चालवता येतो)
@@ -925,7 +752,6 @@ Sort	Column	स्तंभ
 	Forecast end (date or number; blank: a third of the history):	अंदाजाचा शेवट (दिनांक किंवा संख्या; रिक्त: इतिहासाचा एक-तृतीयांश):
 	Format Chart pane	चार्ट स्वरूप उपखंड
 	Format as Table	सारणी म्हणून स्वरूपित करा
-	Hide	लपवा
 	Hide Sheet	पत्रक लपवा
 	Hierarchy & more	पदानुक्रम आणि इतर
 	Highlighter	हायलाइटर
@@ -956,7 +782,6 @@ Sort	Column	स्तंभ
 	Print Area	मुद्रण क्षेत्र
 	Print Titles	मुद्रण शीर्षके
 	Protect Workbook structure	कार्यपुस्तिकेची रचना संरक्षित करा
-	Redo	पुन्हा करा
 	Scatter or Bubble	स्कॅटर किंवा बबल
 	Search and run any command	कोणताही आदेश शोधा आणि चालवा
 	Search commands	आदेश शोधा
@@ -973,14 +798,10 @@ Sort	Column	स्तंभ
 	Text to Columns	मजकुरातून स्तंभ
 	The output range already holds data. Replace it with the report?	आउटपुट श्रेणीत आधीच डेटा आहे. त्याच्या जागी अहवाल ठेवायचा का?
 	Top Align	वर संरेखित करा
-	Undo	पूर्ववत करा
 	Undo list	पूर्ववत करण्याची सूची
 	Unhide Sheet…	पत्रक दाखवा…
-	Up	वर
 	Version, contributors and the AI models that helped	आवृत्ती, योगदानकर्ते आणि मदत करणारी AI मॉडेल्स
 	What-If Analysis	जर-तर विश्लेषण
-	Zoom In	मोठे करून पाहा
-	Zoom Out	लहान करून पाहा
 	Zoom to 100%	100% झूम करा
 	Zoom to Selection	निवडीपर्यंत झूम करा
 	Zoom…	झूम…
@@ -988,7 +809,6 @@ Sort	Column	स्तंभ
 	¥ Japanese	¥ जपानी
 	€ Euro	€ युरो
 Tab	Insert	घाला
-	AutoSave	स्वयं-जतन
 	Insert\nSlicer	स्लाइसर\nघाला
 	Pen\nBlack	पेन\nकाळा
 	Pen\nBlue	पेन\nनिळा
@@ -1008,7 +828,6 @@ Tab	Insert	घाला
 	Move to Row Labels	पंक्ती लेबलांमध्ये हलवा
 	Move to Values	मूल्यांमध्ये हलवा
 	PivotTable Fields	PivotTable क्षेत्रे
-	Refresh	रीफ्रेश करा
 	Remove Field	क्षेत्र काढा
 	Report Layout	अहवालाची मांडणी
 	Show as % of Grand Total	एकूण बेरजेच्या % म्हणून दाखवा
@@ -1029,16 +848,13 @@ Tab	Insert	घाला
 	Source:	स्रोत:
 	End date:	अंतिम दिनांक:
 	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	कार्यपुस्तिकेचे संरक्षण: रचना (पत्रके जोडता, हलवता, लपवता किंवा हटवता येत नाहीत आणि त्यांची नावे बदलता येत नाहीत).
-	Printer	प्रिंटर
 	Select a printer	प्रिंटर निवडा
 	Refresh printers	प्रिंटरची सूची रीफ्रेश करा
-	Copies	प्रती
 	Two-sided printing	दोन्ही बाजूंनी मुद्रण
 	Printer default	प्रिंटरचे डीफॉल्ट
 	One-sided	एकाच बाजूने
 	Two-sided: long edge	दोन्ही बाजूंनी: लांब कडा
 	Two-sided: short edge	दोन्ही बाजूंनी: आखूड कडा
-	Grayscale	राखाडी छटा
 	Finding printers…	प्रिंटर शोधत आहे…
 	No printers found. Configure a system printer or export a PDF.	प्रिंटर सापडले नाहीत. सिस्टममध्ये प्रिंटर सेट करा किंवा PDF निर्यात करा.
 	Printer discovery failed.	प्रिंटर शोधता आले नाहीत.
@@ -1048,21 +864,17 @@ Tab	Insert	घाला
 	Print failed: {error}	मुद्रण अयशस्वी: {error}
 	Print failed: the printing worker stopped.	मुद्रण अयशस्वी: मुद्रण प्रक्रिया थांबली.
 Options	Editing	संपादन
-	Duplicate	प्रतिकृती बनवा
-	Rename	नाव बदला
 	Product Information	उत्पादनाची माहिती
 	Tab Color	टॅबचा रंग
 	Select All Sheets	सर्व पत्रके निवडा
 	Fit selection	निवड बसवा
 	All sheets	सर्व पत्रके
-	Version	आवृत्ती
 	Unhide…	दाखवा…
 	Platform	प्लॅटफॉर्म
 	Unprotect Sheet…	पत्रकाचे संरक्षण काढा…
 	AutoSave: save after every change (workbooks saved to a file)	स्वयं-जतन: प्रत्येक बदलानंतर जतन करा (फाइलमध्ये जतन केलेल्या कार्यपुस्तिका)
 	Licence	परवाना
 	Account	खाते
-	No Color	रंग नाही
 	Move or Copy…	हलवा किंवा कॉपी करा…
 	Number Stored as Text	मजकूर म्हणून साठवलेली संख्या
 	Select Data…	डेटा निवडा…
@@ -1077,15 +889,12 @@ Options	Editing	संपादन
 	Macros…	मॅक्रो…
 	Recording	रेकॉर्डिंग सुरू आहे
 	New Macro	नवीन मॅक्रो
-	Show	दाखवा
 	Collapse dialog	संवाद संकुचित करा
 	Expand dialog	संवाद विस्तारा
 	Distinct Count	वेगळ्या मूल्यांची मोजणी
 	A calculated field can't use Distinct Count.	गणना केलेल्या क्षेत्रात वेगळ्या मूल्यांची मोजणी वापरता येत नाही.
 	This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count.	या कार्यपुस्तिकेतील एका PivotTable मध्ये वेगळ्या मूल्यांच्या मोजणीचे मूल्य क्षेत्र आहे. .xlsx फाइलमध्ये ते साधी मोजणी आणि फक्त GridCraft वाचू शकणारी खूण अशा स्वरूपात साठवले जाते, त्यामुळे Excel मध्ये रीफ्रेश केल्यास ते साधी मोजणी बनते.
 	Numerical Count	संख्यात्मक मोजणी
-	Minimum	किमान
-	Maximum	कमाल
 	Circular References: {cell}	चक्राकार संदर्भ: {cell}
 	Width: {chars} ({pixels} pixels)	रुंदी: {chars} ({pixels} पिक्सेल)
 	Height: {points} ({pixels} pixels)	उंची: {points} ({pixels} पिक्सेल)
@@ -1196,10 +1005,8 @@ Options	Editing	संपादन
 	Format Style:	स्वरूप शैली:
 	2-Color Scale	2-रंग श्रेणी
 	3-Color Scale	3-रंग श्रेणी
-	Midpoint	मध्यबिंदू
 	Lowest value	सर्वांत कमी मूल्य
 	Highest value	सर्वांत जास्त मूल्य
-	Percent	टक्के
 	Percentile	शततमक
 	Formula	सूत्र
 	More Rules…	अधिक नियम…
@@ -1226,8 +1033,6 @@ Options	Editing	संपादन
 	Table (⌘T)	सारणी (⌘T)
 	Undo (⌘Z)	पूर्ववत करा (⌘Z)
 	New Workbook	नवीन कार्यपुस्तिका
-	Save As…	म्हणून जतन करा…
-	Print…	मुद्रित करा…
 	Export as PDF…	PDF म्हणून निर्यात करा…
 	Save a Copy as Excel Workbook (.xlsx)…	Excel कार्यपुस्तिका (.xlsx) म्हणून प्रत जतन करा…
 	Export as CSV…	CSV म्हणून निर्यात करा…
@@ -1260,12 +1065,6 @@ Options	Editing	संपादन
 	A Date Occurring…	या काळातील दिनांक…
 	Duplicate Values…	डुप्लिकेट मूल्ये…
 	Top/Bottom Rules	शीर्ष/तळ नियम
-	Blue	निळा
-	Green	हिरवा
-	Red	लाल
-	Orange	नारिंगी
-	Light Blue	फिकट निळा
-	Purple	जांभळा
 	Green - Yellow - Red	हिरवा - पिवळा - लाल
 	Red - Yellow - Green	लाल - पिवळा - हिरवा
 	Green - White - Red	हिरवा - पांढरा - लाल
@@ -1283,7 +1082,6 @@ Options	Editing	संपादन
 	Manage Rules…	नियम व्यवस्थापित करा…
 	Good, Bad and Neutral	चांगले, वाईट आणि तटस्थ
 	Bad	वाईट
-	Good	चांगले
 	Neutral	तटस्थ
 	Data and Model	डेटा आणि मॉडेल
 	Calculation	गणना
@@ -1292,32 +1090,23 @@ Options	Editing	संपादन
 	Input	इनपुट
 	Linked Cell	जोडलेला सेल
 	Note	नोंद
-	Output	आउटपुट
 	Warning Text	इशारा मजकूर
 	Titles and Headings	शीर्षके आणि मथळे
 	Heading 1	मथळा 1
 	Heading 2	मथळा 2
 	Heading 3	मथळा 3
 	Heading 4	मथळा 4
-	Total	एकूण
 	Themed Cell Styles	थीमनुसार सेल शैली
 	Number Format	संख्या स्वरूप
 	Comma [0]	स्वल्पविराम [0]
 	Currency [0]	चलन [0]
 	Place in Cell	सेलमध्ये ठेवा
 	Place over Cells	सेलवर ठेवा
-	Rectangle	आयत
-	Rounded Rectangle	गोलाकार कोपऱ्यांचा आयत
-	Oval	लंबवर्तुळ
-	Triangle	त्रिकोण
-	Arrow	बाण
 	Column	स्तंभ
 	Win/Loss	जय/पराजय
 	Type to filter…	फिल्टर करण्यासाठी टाइप करा…
 	Sort Ascending	चढत्या क्रमाने लावा
 	Sort Descending	उतरत्या क्रमाने लावा
-	Search	शोधा
-	Apply	लागू करा
 	20% - Accent1	20% - ॲक्सेंट1
 	20% - Accent2	20% - ॲक्सेंट2
 	20% - Accent3	20% - ॲक्सेंट3
@@ -1342,7 +1131,6 @@ Options	Editing	संपादन
 	Accent4	ॲक्सेंट4
 	Accent5	ॲक्सेंट5
 	Accent6	ॲक्सेंट6
-	Recent Colors	अलीकडील रंग
 	More Colors…	अधिक रंग…
 	Hex	हेक्स
 	Page Break Preview	पृष्ठ खंड पूर्वावलोकन
@@ -1351,7 +1139,6 @@ Options	Editing	संपादन
 	Treemap	ट्रीमॅप
 	Sunburst	सनबर्स्ट
 	Stock	शेअर बाजार
-	Bar	बार
 	Drag to fill cells. Drag from inside a cell to select a range.	सेल भरण्यासाठी ओढा. श्रेणी निवडण्यासाठी सेलच्या आतून ओढा.
 	Highlight the active cell's row	सक्रिय सेलची पंक्ती ठळकपणे दाखवा
 	Display options for this workbook	या कार्यपुस्तिकेसाठी प्रदर्शन पर्याय

@@ -23,28 +23,18 @@
 	Insert Paste	ചേർത്ത് ഒട്ടിക്കുക
 	Format Painter (double-click to keep it on)	ഫോർമാറ്റ് പെയിന്റർ (തുടർന്നും ഉപയോഗിക്കാൻ ഇരട്ട ക്ലിക്ക് ചെയ്യുക)
 	Double Underline	ഇരട്ട അടിവര
-	Strikethrough	വെട്ടിവര
-	Increase Font Size	അക്ഷരവലുപ്പം കൂട്ടുക
-	Decrease Font Size	അക്ഷരവലുപ്പം കുറയ്ക്കുക
 	Wrap Text	എഴുത്ത് മടക്കുക
 	Merge & Center	ഒന്നിപ്പിച്ച് മധ്യത്തിലാക്കുക
-	Merge Cells	സെല്ലുകൾ ഒന്നിപ്പിക്കുക
 	Merge Across	വരി തോറും ഒന്നിപ്പിക്കുക
 	Unmerge Cells	സെല്ലുകൾ വേർപെടുത്തുക
 	Fill Color	നിറയ്ക്കൽ നിറം
 	Font Color	അക്ഷരനിറം
-	Borders	അതിരുകൾ
 	Top\nAlign	മുകളിൽ\nവിന്യസിക്കുക
 	Middle\nAlign	മധ്യത്തിൽ\nവിന്യസിക്കുക
 	Bottom\nAlign	താഴെ\nവിന്യസിക്കുക
-	Left	ഇടത്
-	Right	വലത്
-	Center	മധ്യം
-	Horizontal	തിരശ്ചീനം
 	Vertical Text	ലംബ എഴുത്ത്
 	Decrease Indent	ഇൻഡന്റ് കുറയ്ക്കുക
 	Increase Indent	ഇൻഡന്റ് കൂട്ടുക
-	Orientation	ദിശ
 Page Layout	Orientation	പേജ് ദിശ
 	Angle Counterclockwise	എതിർഘടികാരദിശയിൽ ചരിക്കുക
 	Angle Clockwise	ഘടികാരദിശയിൽ ചരിക്കുക
@@ -63,8 +53,6 @@ Page Layout	Orientation	പേജ് ദിശ
 	Format Cells…	സെല്ലുകൾ ഫോർമാറ്റ് ചെയ്യുക…
 	Format Cell Alignment…	സെൽ വിന്യാസം ഫോർമാറ്റ് ചെയ്യുക…
 	Format\nPane	ഫോർമാറ്റ്\nപാളി
-	Format	ഫോർമാറ്റ്
-	Insert	ചേർക്കുക
 	Insert Cells…	സെല്ലുകൾ ചേർക്കുക…
 	Delete Cells…	സെല്ലുകൾ നീക്കം ചെയ്യുക…
 	Insert Sheet Rows	ഷീറ്റ് വരികൾ ചേർക്കുക
@@ -81,8 +69,6 @@ Page Layout	Orientation	പേജ് ദിശ
 	Hide Columns	നിരകൾ മറയ്ക്കുക
 	Unhide Columns	നിരകൾ കാണിക്കുക
 	Lock Cell	സെൽ ലോക്ക് ചെയ്യുക
-	Clear	മായ്ക്കുക
-	Clear All	എല്ലാം മായ്ക്കുക
 	Clear Formats	ഫോർമാറ്റുകൾ മായ്ക്കുക
 	Clear Contents	ഉള്ളടക്കം മായ്ക്കുക
 	Clear Comments and Notes	അഭിപ്രായങ്ങളും കുറിപ്പുകളും മായ്ക്കുക
@@ -90,39 +76,29 @@ Page Layout	Orientation	പേജ് ദിശ
 	AutoSum	സ്വയം തുക
 	Flash\nFill	ഫ്ലാഷ്\nഫിൽ
 	Flash Fill	ഫ്ലാഷ് ഫിൽ
-	Fill	നിറയ്ക്കുക
 	Clear Print Area	അച്ചടി മേഖല മായ്ക്കുക
 	Find &\nSelect	കണ്ടെത്തുക &\nതിരഞ്ഞെടുക്കുക
-	Find…	കണ്ടെത്തുക…
 	Replace…	മാറ്റിസ്ഥാപിക്കുക…
 	Go To…	പോകുക…
 	Go To Special…	പ്രത്യേക ഇടത്തേക്ക് പോകുക…
 	PivotTable	PivotTable
 	Recommended\nCharts	ശുപാർശിത\nചാർട്ടുകൾ
-	Table	പട്ടിക
 	Pictures	ചിത്രങ്ങൾ
-	Shapes	ആകൃതികൾ
 	Icons	ഐക്കണുകൾ
 	Text\nBox	എഴുത്ത്\nബോക്സ്
-	Comment	അഭിപ്രായം
 	New\nComment	പുതിയ\nഅഭിപ്രായം
 	New Note	പുതിയ കുറിപ്പ്
 	Show/Hide Note	കുറിപ്പ് കാണിക്കുക/മറയ്ക്കുക
 	Header &\nFooter	മേൽക്കുറിപ്പ് &\nഅടിക്കുറിപ്പ്
 	Text to\nColumns	എഴുത്ത്\nനിരകളാക്കുക
-	Link	ലിങ്ക്
-	Symbol	ചിഹ്നം
 	Sparklines	സ്പാർക്ക്‌ലൈനുകൾ
 	Checkbox	ചെക്ക്ബോക്സ്
 	Insert checkboxes in the selected cells	തിരഞ്ഞെടുത്ത സെല്ലുകളിൽ ചെക്ക്ബോക്സുകൾ ചേർക്കുക
 	Header & Footer	മേൽക്കുറിപ്പ് & അടിക്കുറിപ്പ്
 	Draw with ink	മഷി ഉപയോഗിച്ച് വരയ്ക്കുക
-	Eraser	ഇറേസർ
 	Ink to\nShape	മഷി\nആകൃതിയാക്കുക
 	Select\nObjects	ഒബ്ജക്റ്റുകൾ\nതിരഞ്ഞെടുക്കുക
 	Themes	തീമുകൾ
-	Margins	മാർജിനുകൾ
-	Size	വലുപ്പം
 	Print\nArea	അച്ചടി\nമേഖല
 	Set Print Area	അച്ചടി മേഖല സജ്ജമാക്കുക
 	Breaks	ബ്രേക്കുകൾ
@@ -134,9 +110,6 @@ Page Layout	Orientation	പേജ് ദിശ
 	Sheet Right-to-Left	ഷീറ്റ് വലത്തുനിന്ന് ഇടത്തോട്ട്
 	Narrow	ഇടുങ്ങിയത്
 	Wide	വീതിയുള്ളത്
-	Normal	സാധാരണ
-	Portrait	പോർട്രെയ്റ്റ്
-	Landscape	ലാൻഡ്‌സ്‌കേപ്പ്
 	Custom Margins…	ഇഷ്ടാനുസൃത മാർജിനുകൾ…
 	Insert\nFunction	ഫംഗ്ഷൻ\nചേർക്കുക
 	Name\nManager	പേര്\nമാനേജർ
@@ -153,15 +126,12 @@ Page Layout	Orientation	പേജ് ദിശ
 	Calculation\nOptions	കണക്കുകൂട്ടൽ\nഓപ്ഷനുകൾ
 	Calculate Now	ഇപ്പോൾ കണക്കാക്കുക
 	Calculate Sheet	ഷീറ്റ് കണക്കാക്കുക
-	Automatic	സ്വയമേവ
 	Automatic Except for Data Tables	ഡാറ്റ പട്ടികകൾ ഒഴികെ സ്വയമേവ
 	Manual	സ്വമേധയാ
 	Sort &\nFilter	അടുക്കുക &\nഫിൽട്ടർ
-	Sort	അടുക്കുക
 	Sort A to Z	A മുതൽ Z വരെ അടുക്കുക
 	Sort Z to A	Z മുതൽ A വരെ അടുക്കുക
 	Custom Sort…	ഇഷ്ടാനുസൃത അടുക്കൽ…
-	Filter	ഫിൽട്ടർ
 	Reapply	വീണ്ടും പ്രയോഗിക്കുക
 	Get Data\n(Text/CSV)	ഡാറ്റ നേടുക\n(എഴുത്ത്/CSV)
 	Remove\nDuplicates	തനിപ്പകർപ്പുകൾ\nനീക്കം ചെയ്യുക
@@ -170,8 +140,6 @@ Page Layout	Orientation	പേജ് ദിശ
 	Data Validation…	ഡാറ്റ സാധൂകരണം…
 	Circle Invalid Data	അസാധുവായ ഡാറ്റ വൃത്തത്തിലാക്കുക
 	Clear Validation	സാധൂകരണം മായ്ക്കുക
-	Group	ഗ്രൂപ്പ് ചെയ്യുക
-	Ungroup	ഗ്രൂപ്പ് വേർപെടുത്തുക
 	Show Detail	വിശദാംശം കാണിക്കുക
 	Hide Detail	വിശദാംശം മറയ്ക്കുക
 	Subtotal	ഉപതുക
@@ -183,12 +151,9 @@ Page Layout	Orientation	പേജ് ദിശ
 	Scenario Manager…	സാഹചര്യ മാനേജർ…
 	Goal Seek…	ലക്ഷ്യ അന്വേഷണം…
 	Forecast\nSheet	പ്രവചന\nഷീറ്റ്
-	Spelling	അക്ഷരത്തെറ്റ് പരിശോധന
 	Check\nAccessibility	പ്രവേശനക്ഷമത\nപരിശോധിക്കുക
 	Threaded Comments	ത്രെഡ് ചെയ്ത അഭിപ്രായങ്ങൾ
 	Show\nComments	അഭിപ്രായങ്ങൾ\nകാണിക്കുക
-	Previous	മുമ്പത്തേത്
-	Next	അടുത്തത്
 	Previous Comment	മുമ്പത്തെ അഭിപ്രായം
 	Next Comment	അടുത്ത അഭിപ്രായം
 	Show All Notes	എല്ലാ കുറിപ്പുകളും കാണിക്കുക
@@ -198,14 +163,11 @@ Page Layout	Orientation	പേജ് ദിശ
 	Allow Edit Ranges	ശ്രേണികൾ തിരുത്താൻ അനുവദിക്കുക
 	Unprotect\nSheet	ഷീറ്റ് പരിരക്ഷ\nനീക്കുക
 	Protect Sheet…	ഷീറ്റ് പരിരക്ഷിക്കുക…
-	Comments	അഭിപ്രായങ്ങൾ
 	Notes	കുറിപ്പുകൾ
 	Page Break\nPreview	പേജ് ബ്രേക്ക്\nപ്രിവ്യൂ
 	Page\nLayout	പേജ്\nലേഔട്ട്
 	Formula Bar	സൂത്രവാക്യ ബാർ
 	Gridlines	ഗ്രിഡ്‌ലൈനുകൾ
-	Headings	തലക്കെട്ടുകൾ
-	Zoom	സൂം
 	100%	100%
 	Zoom to\nSelection	തിരഞ്ഞെടുപ്പിലേക്ക്\nസൂം ചെയ്യുക
 	Freeze\nPanes	പാളികൾ\nമരവിപ്പിക്കുക
@@ -217,19 +179,13 @@ Page Layout	Orientation	പേജ് ദിശ
 	Display theme	ഡിസ്‌പ്ലേ തീം
 	Animations	ആനിമേഷനുകൾ
 	Glide the selection outline to the cell you move to instead of jumping there	തിരഞ്ഞെടുപ്പിന്റെ ബാഹ്യരേഖ ചാടുന്നതിനു പകരം നിങ്ങൾ പോകുന്ന സെല്ലിലേക്ക് ഒഴുകിനീങ്ങുന്നു
-	System	സിസ്റ്റം
-	Light	ഇളം
-	Dark	ഇരുണ്ട
-	Interface language	ഇന്റർഫേസ് ഭാഷ
 	Interface size	ഇന്റർഫേസ് വലുപ്പം
-	Auto	സ്വയമേവ
 	Drag to freeze columns	നിരകൾ മരവിപ്പിക്കാൻ വലിക്കുക
 	Drag to freeze rows	വരികൾ മരവിപ്പിക്കാൻ വലിക്കുക
 	Command\nPalette	കമാൻഡ്\nപാലറ്റ്
 	Agent\nControl	ഏജന്റ്\nനിയന്ത്രണം
 	Action\nJournal	പ്രവർത്തന\nജേണൽ
 	About\nGridCraft	GridCraft\nവിവരം
-	Share	പങ്കിടുക
 	Add Chart\nElement	ചാർട്ട് ഘടകം\nചേർക്കുക
 	Change\nChart Type	ചാർട്ട് തരം\nമാറ്റുക
 	Switch\nRow/Column	വരി/നിര\nപരസ്പരം മാറ്റുക
@@ -258,42 +214,26 @@ Page Layout	Orientation	പേജ് ദിശ
 	Data Bars	ഡാറ്റ ബാറുകൾ
 	Color Scales	നിറ സ്കെയിലുകൾ
 	Icon Sets	ഐക്കൺ സെറ്റുകൾ
-	Home	ഹോം
-	Draw	വരയ്ക്കുക
 	Page Layout	പേജ് ലേഔട്ട്
 	Formulas	സൂത്രവാക്യങ്ങൾ
-	Data	ഡാറ്റ
-	Review	അവലോകനം
-	View	കാഴ്ച
-	Automate	സ്വയമേവയാക്കുക
 	Table Design	പട്ടിക രൂപകൽപ്പന
 	Chart Design	ചാർട്ട് രൂപകൽപ്പന
-	Ready	തയ്യാർ
 	Enter	നൽകുക
 	Point	ചൂണ്ടുക
-	Calculate	കണക്കാക്കുക
 	Select destination and press Enter or choose Paste	ലക്ഷ്യസ്ഥാനം തിരഞ്ഞെടുത്ത് Enter അമർത്തുക അല്ലെങ്കിൽ ഒട്ടിക്കുക തിരഞ്ഞെടുക്കുക
-	Number	സംഖ്യ
 	Currency	കറൻസി
 	Accounting	അക്കൗണ്ടിംഗ്
-	Date	തീയതി
-	Time	സമയം
-	Percentage	ശതമാനം
 	Fraction	ഭിന്നസംഖ്യ
 	Scientific	ശാസ്ത്രീയം
-	Special	പ്രത്യേകം
-	Custom	ഇഷ്ടാനുസൃതം
 	Short Date	ചെറിയ തീയതി
 	Long Date	നീണ്ട തീയതി
 	More Number Formats…	കൂടുതൽ സംഖ്യാ ഫോർമാറ്റുകൾ…
 	Financial	സാമ്പത്തികം
 	Logical	യുക്തിപരം
 Sheet Options	View	കാണുക
-	Print	അച്ചടിക്കുക
 	Click to add data	ഡാറ്റ ചേർക്കാൻ ക്ലിക്ക് ചെയ്യുക
 	Add header	മേൽക്കുറിപ്പ് ചേർക്കുക
 	Add footer	അടിക്കുറിപ്പ് ചേർക്കുക
-	(none)	(ഒന്നുമില്ല)
 	Header	മേൽക്കുറിപ്പ്
 	Footer	അടിക്കുറിപ്പ്
 	Page\nNumber	പേജ്\nനമ്പർ
@@ -308,56 +248,34 @@ Sheet Options	View	കാണുക
 	Page Number	പേജ് നമ്പർ
 	Number of Pages	പേജുകളുടെ എണ്ണം
 	Current Date	നിലവിലെ തീയതി
-	Current Time	നിലവിലെ സമയം
 	File Path	ഫയൽ പാത
-	File Name	ഫയൽ പേര്
 	Sheet Name	ഷീറ്റ് പേര്
 	Go to Header	മേൽക്കുറിപ്പിലേക്ക് പോകുക
 	Different First Page	ആദ്യ പേജ് വ്യത്യസ്തം
 	Different Odd & Even Pages	ഒറ്റ & ഇരട്ട പേജുകൾ വ്യത്യസ്തം
 	Go to Footer	അടിക്കുറിപ്പിലേക്ക് പോകുക
-	Ruler	റൂളർ
 	Back	തിരികെ
-	Open	തുറക്കുക
-	Info	വിവരം
-	Save As	മറ്റൊരു പേരിൽ സംരക്ഷിക്കുക
-	Export	കയറ്റുമതി ചെയ്യുക
-	Options	ഓപ്ഷനുകൾ
 	Blank workbook	ശൂന്യമായ വർക്ക്ബുക്ക്
-	Recent	അടുത്തിടെ ഉപയോഗിച്ചവ
 	No recent workbooks yet.	അടുത്തിടെ ഉപയോഗിച്ച വർക്ക്ബുക്കുകൾ ഇതുവരെയില്ല.
 	More workbooks	കൂടുതൽ വർക്ക്ബുക്കുകൾ
-	Browse…	ബ്രൗസ് ചെയ്യുക…
 	Not saved yet	ഇതുവരെ സംരക്ഷിച്ചിട്ടില്ല
-	Location	സ്ഥാനം
 	Sheets	ഷീറ്റുകൾ
 	Protect Workbook	വർക്ക്ബുക്ക് പരിരക്ഷിക്കുക
 	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	ഷീറ്റ് ഘടന ലോക്ക് ചെയ്തിരിക്കുന്നു: ഷീറ്റുകൾ ചേർക്കാനോ നീക്കാനോ പേരുമാറ്റാനോ നീക്കം ചെയ്യാനോ കഴിയില്ല.
 	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	ഷീറ്റുകൾ ചേർക്കാനോ നീക്കാനോ പേരുമാറ്റാനോ നീക്കം ചെയ്യാനോ കഴിയാത്തവിധം ഷീറ്റ് ഘടന ലോക്ക് ചെയ്യുക.
-	Properties	പ്രോപ്പർട്ടികൾ
-	Title	ശീർഷകം
-	Subject	വിഷയം
-	Author	രചയിതാവ്
-	Company	കമ്പനി
-	Keywords	കീവേഡുകൾ
-	Description	വിവരണം
 	No workbook is open.	വർക്ക്ബുക്കൊന്നും തുറന്നിട്ടില്ല.
 	Save as type	ഫയൽ തരം
 	Excel Workbook (*.xlsx)	Excel വർക്ക്ബുക്ക് (*.xlsx)
 	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (കോമ ഉപയോഗിച്ച് വേർതിരിച്ചത്) (*.csv)
 	Web Page (*.html)	വെബ് പേജ് (*.html)
 	PDF (*.pdf)	PDF (*.pdf)
-	Download	ഡൗൺലോഡ് ചെയ്യുക
 	A CSV file, web page or PDF is a copy: the workbook keeps its own file.	CSV ഫയലോ വെബ് പേജോ PDF-ഓ ഒരു പകർപ്പ് മാത്രമാണ്: വർക്ക്ബുക്കിന് അതിന്റെ സ്വന്തം ഫയൽ തുടരും.
 	Save the workbook under another name or in another folder.	വർക്ക്ബുക്ക് മറ്റൊരു പേരിലോ മറ്റൊരു ഫോൾഡറിലോ സംരക്ഷിക്കുക.
 	Print Active Sheets	സജീവ ഷീറ്റുകൾ അച്ചടിക്കുക
 	Print Entire Workbook	മുഴുവൻ വർക്ക്ബുക്കും അച്ചടിക്കുക
 	Fit Sheet on One Page	ഷീറ്റ് ഒരു പേജിൽ ഒതുക്കുക
 	Page Setup…	പേജ് സജ്ജീകരണം…
-	Page {page} of {pages}	പേജ് {page} / {pages}
 	Nothing to print.	അച്ചടിക്കാൻ ഒന്നുമില്ല.
-	Previous page	മുമ്പത്തെ പേജ്
-	Next page	അടുത്ത പേജ്
 	Create PDF	PDF സൃഷ്ടിക്കുക
 	Save the sheet as a PDF document that keeps its page layout.	ഷീറ്റിനെ അതിന്റെ പേജ് ലേഔട്ട് നിലനിർത്തുന്ന PDF പ്രമാണമായി സംരക്ഷിക്കുക.
 	Change File Type	ഫയൽ തരം മാറ്റുക
@@ -378,12 +296,8 @@ Options	Save	സംരക്ഷിക്കുക
 	Bottom Margin	താഴത്തെ മാർജിൻ
 	Header Margin	മേൽക്കുറിപ്പ് മാർജിൻ
 	Footer Margin	അടിക്കുറിപ്പ് മാർജിൻ
-	Modified	പരിഷ്കരിച്ചത്
-	Not available	ലഭ്യമല്ല
 	Just now	ഇപ്പോൾ
 	Yesterday	ഇന്നലെ
-	{n} min ago	{n} മിനിറ്റ് മുമ്പ്
-	{n} h ago	{n} മണിക്കൂർ മുമ്പ്
 	{n} days ago	{n} ദിവസം മുമ്പ്
 	{n} weeks ago	{n} ആഴ്ച മുമ്പ്
 	{n} months ago	{n} മാസം മുമ്പ്
@@ -432,7 +346,6 @@ Options	Save	സംരക്ഷിക്കുക
 	A calculated field can't use Distinct Count.	കണക്കാക്കിയ ഫീൽഡിൽ വ്യത്യസ്ത എണ്ണം ഉപയോഗിക്കാൻ കഴിയില്ല.
 	A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.	സ്വതന്ത്രമായി പുതുതായി എഴുതിയ, Rust-ൽ നിർമ്മിച്ച ഓപ്പൺ സോഴ്സ് സ്പ്രെഡ്ഷീറ്റ്. ArtCraft-ന്റെ ഭാഗം.
 	A to Z	A മുതൽ Z വരെ
-	About	വിവരം
 	About GridCraft	GridCraft-നെക്കുറിച്ച്
 	Accent1	ഊന്നൽ 1
 	Accent2	ഊന്നൽ 2
@@ -440,23 +353,17 @@ Options	Save	സംരക്ഷിക്കുക
 	Accent4	ഊന്നൽ 4
 	Accent5	ഊന്നൽ 5
 	Accent6	ഊന്നൽ 6
-	Accessibility	പ്രവേശനക്ഷമത
 	Account	അക്കൗണ്ട്
 	Action	പ്രവർത്തനം
 	Action Journal	പ്രവർത്തന ജേണൽ
-	Add	ചേർക്കുക
 	Add Chart Element	ചാർട്ട് ഘടകം ചേർക്കുക
 	Add Level	തലം ചേർക്കുക
 	Add or Remove Selection	തിരഞ്ഞെടുപ്പ് ചേർക്കുക അല്ലെങ്കിൽ ഒഴിവാക്കുക
 	Add subtotal to (columns, e.g. C,D):	ഉപതുക ചേർക്കേണ്ട നിരകൾ (ഉദാ. C,D):
-	Add to Dictionary	നിഘണ്ടുവിൽ ചേർക്കുക
 	Add-in and Automation	ആഡ്-ഇൻ, ഓട്ടോമേഷൻ
 	Agent Control	ഏജന്റ് നിയന്ത്രണം
 	Aggregate duplicates using	ആവർത്തനങ്ങൾ സംഗ്രഹിക്കേണ്ട രീതി
-	Align Left	ഇടത്തേക്ക് വിന്യസിക്കുക
-	Align Right	വലത്തേക്ക് വിന്യസിക്കുക
 	Align with Page Margins	പേജ് മാർജിനുകളുമായി വിന്യസിക്കുക
-	All	എല്ലാം
 	All Borders	എല്ലാ അതിരുകളും
 	All Charts	എല്ലാ ചാർട്ടുകളും
 	All done. We made {count} replacements.	പൂർത്തിയായി. മാറ്റിസ്ഥാപിച്ചവയുടെ എണ്ണം: {count}.
@@ -470,29 +377,20 @@ Options	Save	സംരക്ഷിക്കുക
 	Analysis Tools	വിശകലന ഉപകരണങ്ങൾ
 	Anova: Single Factor	അനോവ: ഏക ഘടകം
 	Any value	ഏത് മൂല്യവും
-	Apply	പ്രയോഗിക്കുക
-	Area	ഏരിയ
-	Arrow	അമ്പ്
 	Assign Action…	പ്രവർത്തനം നൽകുക…
 	At each change in (column letter):	ഓരോ മാറ്റത്തിലും (നിരയുടെ അക്ഷരം):
 	Auto Fill Options	സ്വയം നിറയ്ക്കൽ ഓപ്ഷനുകൾ
-	AutoSave	സ്വയം സംരക്ഷിക്കൽ
 	AutoSave: save after every change (workbooks saved to a file)	സ്വയം സംരക്ഷിക്കൽ: ഓരോ മാറ്റത്തിനും ശേഷം സംരക്ഷിക്കുക (ഫയലായി സംരക്ഷിച്ച വർക്ക്ബുക്കുകൾ)
 	AutoSum (⌘⇧T)	സ്വയം തുക (⌘⇧T)
 	Automation in this workbook. GridCraft runs its own scripts; a file's VBA project is preserved but not executed.	ഈ വർക്ക്ബുക്കിലെ ഓട്ടോമേഷൻ. GridCraft അതിന്റെ സ്വന്തം സ്ക്രിപ്റ്റുകൾ പ്രവർത്തിപ്പിക്കുന്നു; ഫയലിലെ VBA പ്രോജക്റ്റ് നിലനിർത്തും, പക്ഷേ പ്രവർത്തിപ്പിക്കില്ല.
-	Average	ശരാശരി
 	Background Color:	പശ്ചാത്തല നിറം:
 	Bad	മോശം
-	Bar	ബാർ
 	Before sheet (position, 0 = first):	ഈ ഷീറ്റിന് മുമ്പ് (സ്ഥാനം, 0 = ആദ്യം):
 	Between…	ഇടയിൽ…
 	Bin Range (blank for automatic bins):	ബിൻ ശ്രേണി (ബിന്നുകൾ സ്വയമേവയാകാൻ ശൂന്യമായി വിടുക):
 	Blanks	ശൂന്യമായവ
-	Blue	നീല
 	Blue - White - Red	നീല - വെള്ള - ചുവപ്പ്
 	Bold (⌘B)	കടുപ്പമുള്ളത് (⌘B)
-	Border	അതിര്
-	Bottom	താഴെ
 	Bottom Align	താഴെ വിന്യസിക്കുക
 	Bottom Border	താഴത്തെ അതിര്
 	Bottom Double Border	താഴത്തെ ഇരട്ട അതിര്
@@ -509,16 +407,12 @@ Options	Save	സംരക്ഷിക്കുക
 	Calculation Options	കണക്കുകൂട്ടൽ ഓപ്ഷനുകൾ
 	Can't use function '{function}' in math mode	ഗണിത മോഡിൽ '{function}' ഫംഗ്ഷൻ ഉപയോഗിക്കാൻ കഴിയില്ല
 	Can't use function '{function}' in text mode	എഴുത്ത് മോഡിൽ '{function}' ഫംഗ്ഷൻ ഉപയോഗിക്കാൻ കഴിയില്ല
-	Cancel	റദ്ദാക്കുക
 	Cannot use both \\tag and \\nonumber in the same row	ഒരേ വരിയിൽ \\tag, \\nonumber എന്നിവ രണ്ടും ഉപയോഗിക്കാൻ കഴിയില്ല
-	Category:	വിഭാഗം:
 	Cell Color	സെൽ നിറം
 	Cell Editor	സെൽ എഡിറ്റർ
 	Cell Styles	സെൽ ശൈലികൾ
 	Cell Values	സെൽ മൂല്യങ്ങൾ
 	Center Across Selection	തിരഞ്ഞെടുപ്പിന് കുറുകെ മധ്യത്തിലാക്കുക
-	Change	മാറ്റുക
-	Change All	എല്ലാം മാറ്റുക
 	Change Chart Type	ചാർട്ട് തരം മാറ്റുക
 	Chart	ചാർട്ട്
 	Chart Title	ചാർട്ട് ശീർഷകം
@@ -535,7 +429,6 @@ Options	Save	സംരക്ഷിക്കുക
 	Clustered Bar	കൂട്ടമായ ബാർ
 	Clustered Column	കൂട്ടമായ സ്തംഭം
 	Collapse dialog	ഡയലോഗ് ചുരുക്കുക
-	Color:	നിറം:
 	Column	സ്തംഭം
 	Column Width	നിരയുടെ വീതി
 	Column chart	സ്തംഭ ചാർട്ട്
@@ -543,7 +436,6 @@ Options	Save	സംരക്ഷിക്കുക
 	Column width (characters):	നിരയുടെ വീതി (അക്ഷരങ്ങൾ):
 	Column widths	നിര വീതികൾ
 	Column {letters}	നിര {letters}
-	Columns	നിരകൾ
 	Columns (blank = all, e.g. A,C):	നിരകൾ (ശൂന്യം = എല്ലാം, ഉദാ. A,C):
 	Combo	സംയുക്തം
 	Comma	കോമ
@@ -552,7 +444,6 @@ Options	Save	സംരക്ഷിക്കുക
 	Comments and notes (C)	അഭിപ്രായങ്ങളും കുറിപ്പുകളും (C)
 	Comments pane	അഭിപ്രായ പാളി
 	Compact	ഒതുക്കമുള്ളത്
-	Compatibility	പൊരുത്തം
 	Conditional Formatting Rules Manager	സോപാധിക ഫോർമാറ്റിംഗ് നിയമ മാനേജർ
 	Conditional formats	സോപാധിക ഫോർമാറ്റുകൾ
 	Confidence Level (%):	വിശ്വാസ്യതാ നില (%):
@@ -560,12 +451,10 @@ Options	Save	സംരക്ഷിക്കുക
 	Confidence interval	വിശ്വാസ്യതാ ഇടവേള
 	Confidence level (%):	വിശ്വാസ്യതാ നില (%):
 	Constant is Zero	സ്ഥിരാങ്കം പൂജ്യം
-	Contributors	സംഭാവന നൽകിയവർ
 	Convert Text to Columns	എഴുത്ത് നിരകളാക്കി മാറ്റുക
 	Convert the last ink stroke to a shape	അവസാനത്തെ മഷിവര ആകൃതിയാക്കി മാറ്റുക
 	Convert to Number	സംഖ്യയാക്കി മാറ്റുക
 	Convert to Range	ശ്രേണിയാക്കി മാറ്റുക
-	Copies	പകർപ്പുകൾ
 	Copy (⌘C)	പകർത്തുക (⌘C)
 	Copy Cells	സെല്ലുകൾ പകർത്തുക
 	Copy Level	തലം പകർത്തുക
@@ -603,25 +492,20 @@ Options	Save	സംരക്ഷിക്കുക
 	Delete…	നീക്കം ചെയ്യുക…
 	Description (optional):	വിവരണം (നിർബന്ധമല്ല):
 	Descriptive Statistics	വിവരണാത്മക സ്ഥിതിവിവരക്കണക്ക്
-	Destination:	ലക്ഷ്യസ്ഥാനം:
 	Diagonal ↗	കോണോടുകോൺ ↗
 	Diagonal ↘	കോണോടുകോൺ ↘
 	Diagram	രേഖാചിത്രം
-	Dismiss	ഒഴിവാക്കുക
 	Display options for this workbook	ഈ വർക്ക്ബുക്കിന്റെ പ്രദർശന ഓപ്ഷനുകൾ
 	Display:	പ്രദർശിപ്പിക്കേണ്ടത്:
 	Distinct Count	വ്യത്യസ്ത എണ്ണം
 	Distributed	തുല്യമായി വിതരണം ചെയ്തത്
-	Divide	ഹരിക്കുക
 	Do you want to save the changes you made to {title}?	{title} എന്നതിൽ വരുത്തിയ മാറ്റങ്ങൾ സംരക്ഷിക്കണോ?
-	Don't Save	സംരക്ഷിക്കേണ്ട
 	Double	ഇരട്ട
 	Double Accounting	ഇരട്ട അക്കൗണ്ടിംഗ്
 	Double subscript	ഇരട്ട കീഴക്ഷരം
 	Double superscript	ഇരട്ട മേലക്ഷരം
 	Doughnut	ഡോനട്ട്
 	Doughnut hole size	ഡോനട്ട് ദ്വാരത്തിന്റെ വലുപ്പം
-	Down	താഴേക്ക്
 	Down, then over	താഴേക്ക്, പിന്നെ വശത്തേക്ക്
 	Drag to fill cells. Drag from inside a cell to select a range.	സെല്ലുകൾ നിറയ്ക്കാൻ വലിക്കുക. ശ്രേണി തിരഞ്ഞെടുക്കാൻ സെല്ലിനുള്ളിൽ നിന്ന് വലിക്കുക.
 	Draw a button that runs a macro or a command	മാക്രോയോ കമാൻഡോ പ്രവർത്തിപ്പിക്കുന്ന ബട്ടൺ വരയ്ക്കുക
@@ -635,7 +519,6 @@ Options	Save	സംരക്ഷിക്കുക
 	Edit Text	എഴുത്ത് തിരുത്തുക
 	Edit chart title	ചാർട്ട് ശീർഷകം തിരുത്തുക
 	Edit the Rule Description	നിയമത്തിന്റെ വിവരണം തിരുത്തുക
-	Edit…	തിരുത്തുക…
 	End date:	അവസാന തീയതി:
 	Engineering	എഞ്ചിനീയറിംഗ്
 	Entire column	മുഴുവൻ നിര
@@ -650,7 +533,6 @@ Options	Save	സംരക്ഷിക്കുക
 	Error style	പിശക് ശൈലി
 	Errors	പിശകുകൾ
 	Every command run in this session (replayable)	ഈ സെഷനിൽ പ്രവർത്തിപ്പിച്ച എല്ലാ കമാൻഡുകളും (വീണ്ടും പ്രവർത്തിപ്പിക്കാം)
-	Exit	പുറത്തുകടക്കുക
 	Expand dialog	ഡയലോഗ് വികസിപ്പിക്കുക
 	Expand formula bar	സൂത്രവാക്യ ബാർ വികസിപ്പിക്കുക
 	Expected & or \\\\ or \\cr or \\end, got '{got}'	&, \\\\, \\cr അല്ലെങ്കിൽ \\end പ്രതീക്ഷിച്ചു, ലഭിച്ചത് '{got}'
@@ -690,11 +572,8 @@ Options	Save	സംരക്ഷിക്കുക
 	Filter (⌘⇧F)	ഫിൽട്ടർ (⌘⇧F)
 	Filter by Selected Cell's Value	തിരഞ്ഞെടുത്ത സെല്ലിന്റെ മൂല്യം അനുസരിച്ച് ഫിൽട്ടർ ചെയ്യുക
 	Filters	ഫിൽട്ടറുകൾ
-	Find	കണ്ടെത്തുക
 	Find & Select	കണ്ടെത്തുക & തിരഞ്ഞെടുക്കുക
 	Find All	എല്ലാം കണ്ടെത്തുക
-	Find Next	അടുത്തത് കണ്ടെത്തുക
-	Find and Replace	കണ്ടെത്തി മാറ്റിസ്ഥാപിക്കുക
 	Find what:	കണ്ടെത്തേണ്ടത്:
 	Finding printers…	പ്രിന്ററുകൾ കണ്ടെത്തുന്നു…
 	First slice angle	ആദ്യ കഷണത്തിന്റെ കോൺ
@@ -739,16 +618,13 @@ Format Cells	Fill	നിറയ്ക്കൽ
 	Go To Special	പ്രത്യേക ഇടത്തേക്ക് പോകുക
 	Goal Seek	ലക്ഷ്യ അന്വേഷണം
 	Goal Seeking found a solution: {value}	ലക്ഷ്യ അന്വേഷണം പരിഹാരം കണ്ടെത്തി: {value}
-	Good	നല്ലത്
 	Good, Bad and Neutral	നല്ലത്, മോശം, നിഷ്പക്ഷം
 	Got function '{function}' with no arguments as \\tag	\\tag ആയി ആർഗ്യുമെന്റുകളില്ലാത്ത '{function}' ഫംഗ്ഷൻ ലഭിച്ചു
 	Got function '{function}' with no arguments as argument to '{parent}'	ആർഗ്യുമെന്റുകളില്ലാത്ത '{function}' ഫംഗ്ഷൻ '{parent}' എന്നതിന്റെ ആർഗ്യുമെന്റായി ലഭിച്ചു
 	Got function '{function}' with no arguments as subscript	കീഴക്ഷരമായി ആർഗ്യുമെന്റുകളില്ലാത്ത '{function}' ഫംഗ്ഷൻ ലഭിച്ചു
 	Got function '{function}' with no arguments as superscript	മേലക്ഷരമായി ആർഗ്യുമെന്റുകളില്ലാത്ത '{function}' ഫംഗ്ഷൻ ലഭിച്ചു
 	Gradebook	മാർക്ക് പുസ്തകം
-	Grayscale	ഗ്രേസ്കെയിൽ
 	Greater Than…	ഇതിലും വലുത്…
-	Green	പച്ച
 	Green - White - Red	പച്ച - വെള്ള - ചുവപ്പ്
 	Green - Yellow - Red	പച്ച - മഞ്ഞ - ചുവപ്പ്
 	Green Fill with Dark Green Text	കടുംപച്ച എഴുത്തോടെ പച്ച നിറയ്ക്കൽ
@@ -768,16 +644,13 @@ Header Menu	Insert	ചേർക്കുക
 	Heading 4	തലക്കെട്ട് 4
 	Height: {points} ({pixels} pixels)	ഉയരം: {points} ({pixels} പിക്സൽ)
 	Hex	ഹെക്സ്
-	Hidden	മറച്ചത്
 	Hidden: {sheets}	മറച്ചവ: {sheets}
-	Hide	മറയ്ക്കുക
 	Hide Sheet	ഷീറ്റ് മറയ്ക്കുക
 	Hierarchy & more	ശ്രേണീക്രമം & മറ്റുള്ളവ
 	Highest value	ഏറ്റവും ഉയർന്ന മൂല്യം
 	Highlight Cells Rules	സെൽ എടുത്തുകാട്ടൽ നിയമങ്ങൾ
 	Highlight the active cell's row	സജീവ സെല്ലിന്റെ വരി എടുത്തുകാട്ടുക
 	Highlighter	ഹൈലൈറ്റർ
-	Histogram	ഹിസ്റ്റോഗ്രാം
 	Horizontal (Category) Axis Labels:	തിരശ്ചീന (വിഭാഗ) അക്ഷ ലേബലുകൾ:
 	Horizontal axis title:	തിരശ്ചീന അക്ഷത്തിന്റെ ശീർഷകം:
 	Household Budget	കുടുംബ ബജറ്റ്
@@ -813,7 +686,6 @@ Header Menu	Insert	ചേർക്കുക
 	Insert\nSlicer	സ്ലൈസർ\nചേർക്കുക
 	Insert…	ചേർക്കുക…
 	Inside Borders	അകത്തെ അതിരുകൾ
-	Interpolation	ഇന്റർപൊളേഷൻ
 	Interval:	ഇടവേള:
 	Invalid color: '{color}'	അസാധുവായ നിറം: '{color}'
 	Invalid column alignment for array	array-യുടെ നിര വിന്യാസം അസാധുവാണ്
@@ -826,8 +698,6 @@ Header Menu	Insert	ചേർക്കുക
 	Invalid size: '{size}'	അസാധുവായ വലുപ്പം: '{size}'
 	Invalid unit: '{unit}'	അസാധുവായ ഏകകം: '{unit}'
 	Italic (⌘I)	ചരിഞ്ഞത് (⌘I)
-	Join the ArtCraft Discord	ArtCraft Discord-ൽ ചേരുക
-	Justify	ഇരുവശവും ഒപ്പിക്കുക
 	Keep	നിലനിർത്തുക
 	Keep Solver Solution	സോൾവർ പരിഹാരം നിലനിർത്തുക
 	Kth Largest (blank for none):	K-ാമത്തെ ഏറ്റവും വലുത് (വേണ്ടെങ്കിൽ ശൂന്യമായി വിടുക):
@@ -842,21 +712,16 @@ Header Menu	Insert	ചേർക്കുക
 	Legend Entries (Series)	ലെജൻഡ് ഇനങ്ങൾ (സീരീസ്)
 	Less Than…	ഇതിലും ചെറുത്…
 	Licence	ലൈസൻസ്
-	Light Blue	ഇളം നീല
 	Light Red Fill	ഇളം ചുവപ്പ് നിറയ്ക്കൽ
 	Light Red Fill with Dark Red Text	കടുംചുവപ്പ് എഴുത്തോടെ ഇളം ചുവപ്പ് നിറയ്ക്കൽ
-	Line	രേഖ
 	Line chart	രേഖാ ചാർട്ട്
 	Line or Area	രേഖ അല്ലെങ്കിൽ ഏരിയ
 	Line with Markers	അടയാളങ്ങളുള്ള രേഖ
-	Linear	രേഖീയം
 	Linear Trend	രേഖീയ പ്രവണത
 	Link to (web address, e-mail or Sheet!A1):	ലിങ്ക് ചെയ്യേണ്ടത് (വെബ് വിലാസം, ഇ-മെയിൽ അല്ലെങ്കിൽ Sheet!A1):
 	Linked Cell	ലിങ്ക് ചെയ്ത സെൽ
 	Link…	ലിങ്ക്…
-	List	ലിസ്റ്റ്
 	Location Range:	സ്ഥാന ശ്രേണി:
-	Locked	ലോക്ക് ചെയ്തത്
 	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	വർക്ക്ഷീറ്റ് പരിരക്ഷിക്കുന്നതുവരെ (അവലോകനം › ഷീറ്റ് പരിരക്ഷിക്കുക) സെല്ലുകൾ ലോക്ക് ചെയ്യുന്നതിനോ സൂത്രവാക്യങ്ങൾ മറയ്ക്കുന്നതിനോ ഫലമുണ്ടാകില്ല.
 	Lookup & Reference	തിരയൽ & റഫറൻസ്
 	Lowest value	ഏറ്റവും താഴ്ന്ന മൂല്യം
@@ -865,7 +730,6 @@ Header Menu	Insert	ചേർക്കുക
 	Macros	മാക്രോകൾ
 	Macros and scripts in this workbook (Alt+F8)	ഈ വർക്ക്ബുക്കിലെ മാക്രോകളും സ്ക്രിപ്റ്റുകളും (Alt+F8)
 	Macros…	മാക്രോകൾ…
-	Magnification	വലുതാക്കൽ
 	Make Unconstrained Variables Non-Negative	നിബന്ധനയില്ലാത്ത ചരങ്ങൾ നെഗറ്റീവ് അല്ലാതാക്കുക
 	Manage Rules…	നിയമങ്ങൾ കൈകാര്യം ചെയ്യുക…
 	Markers	അടയാളങ്ങൾ
@@ -873,24 +737,16 @@ Header Menu	Insert	ചേർക്കുക
 	Match entire cell contents	സെല്ലിലെ മുഴുവൻ ഉള്ളടക്കവും ഒത്തുനോക്കുക
 	Math & Trig	ഗണിതം & ത്രികോണമിതി
 	Max	പരമാവധി
-	Maximize	വലുതാക്കുക
-	Maximum	പരമാവധി
 	Maximum Change must be a number of 0 or more.	പരമാവധി മാറ്റം 0-ഓ അതിൽ കൂടുതലോ ആയ സംഖ്യയായിരിക്കണം.
 	Maximum Change:	പരമാവധി മാറ്റം:
 	Maximum Iterations must be a whole number from 1 to 32767.	പരമാവധി ആവർത്തനങ്ങൾ 1 മുതൽ 32767 വരെയുള്ള പൂർണ്ണസംഖ്യയായിരിക്കണം.
 	Maximum Iterations:	പരമാവധി ആവർത്തനങ്ങൾ:
 	Maximum:	പരമാവധി:
-	Median	മധ്യമം
 	Middle Align	മധ്യത്തിൽ വിന്യസിക്കുക
-	Midpoint	മധ്യബിന്ദു
 	Min	കുറഞ്ഞത്
-	Minimize	ചെറുതാക്കുക
-	Minimum	കുറഞ്ഞത്
 	Minimum / Source / Formula:	കുറഞ്ഞത് / ഉറവിടം / സൂത്രവാക്യം:
 	Mismatch: \\begin{{begin}} matched by \\end{{end}}	പൊരുത്തക്കേട്: \\begin{{begin}} എന്നതിന് \\end{{end}}
 	Mismatched {command}	പൊരുത്തപ്പെടാത്ത {command}
-	Models	മോഡലുകൾ
-	Modify	പരിഷ്കരിക്കുക
 	Month	മാസം
 	More Borders…	കൂടുതൽ അതിരുകൾ…
 	More Colors…	കൂടുതൽ നിറങ്ങൾ…
@@ -899,8 +755,6 @@ Header Menu	Insert	ചേർക്കുക
 	More Rules…	കൂടുതൽ നിയമങ്ങൾ…
 	More commands	കൂടുതൽ കമാൻഡുകൾ
 	More entries not shown	കൂടുതൽ ഇനങ്ങൾ കാണിച്ചിട്ടില്ല
-	Move Down	താഴേക്ക് നീക്കുക
-	Move Up	മുകളിലേക്ക് നീക്കുക
 	Move or Copy	നീക്കുക അല്ലെങ്കിൽ പകർത്തുക
 	Move or Copy Sheet…	ഷീറ്റ് നീക്കുക അല്ലെങ്കിൽ പകർത്തുക…
 	Move or Copy…	നീക്കുക അല്ലെങ്കിൽ പകർത്തുക…
@@ -911,13 +765,10 @@ Header Menu	Insert	ചേർക്കുക
 	Moving Average	ചലിക്കുന്ന ശരാശരി
 	Multiple \\nonumber in a row	ഒരു വരിയിൽ ഒന്നിലധികം \\nonumber
 	Multiple \\tag in a row	ഒരു വരിയിൽ ഒന്നിലധികം \\tag
-	Multiply	ഗുണിക്കുക
 	My data has headers	എന്റെ ഡാറ്റയ്ക്ക് തലക്കെട്ടുകളുണ്ട്
 	My list has headers	എന്റെ ലിസ്റ്റിന് തലക്കെട്ടുകളുണ്ട്
-	Name	പേര്
 	Name Box	പേര് ബോക്സ്
 	Name Manager	പേര് മാനേജർ
-	Name:	പേര്:
 	Neutral	നിഷ്പക്ഷം
 	New Comment	പുതിയ അഭിപ്രായം
 	New Formatting Rule	പുതിയ ഫോർമാറ്റിംഗ് നിയമം
@@ -928,19 +779,16 @@ Header Menu	Insert	ചേർക്കുക
 	New Worksheet Ply:	പുതിയ വർക്ക്ഷീറ്റ്:
 	New sheet (⇧F11)	പുതിയ ഷീറ്റ് (⇧F11)
 	New title (Modify):	പുതിയ ശീർഷകം (പരിഷ്കരിക്കാൻ):
-	New…	പുതിയത്…
 	Next month	അടുത്ത മാസം
 	Next sheet	അടുത്ത ഷീറ്റ്
 	Next week	അടുത്ത ആഴ്ച
 	No Border	അതിരില്ല
-	No Color	നിറമില്ല
 	No Fill	നിറയ്ക്കൽ ഇല്ല
 	No names defined	പേരുകളൊന്നും നിർവചിച്ചിട്ടില്ല
 	No picture selected	ചിത്രമൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല
 	No printers found. Configure a system printer or export a PDF.	പ്രിന്ററുകളൊന്നും കണ്ടെത്തിയില്ല. സിസ്റ്റം പ്രിന്റർ സജ്ജീകരിക്കുക അല്ലെങ്കിൽ PDF ആയി കയറ്റുമതി ചെയ്യുക.
 	No ranges yet.	ഇതുവരെ ശ്രേണികളൊന്നുമില്ല.
 	No such environment: {name}	ഇങ്ങനെയൊരു എൻവയോൺമെന്റ് ഇല്ല: {name}
-	None	ഒന്നുമില്ല
 	Normal Probability	സാധാരണ സംഭാവ്യത
 	Not in Dictionary ({cell}):	നിഘണ്ടുവിലില്ല ({cell}):
 	Note	കുറിപ്പ്
@@ -949,21 +797,16 @@ Header Menu	Insert	ചേർക്കുക
 	Number Stored as Text	എഴുത്തായി സൂക്ഷിച്ച സംഖ്യ
 	Numbers	സംഖ്യകൾ
 	Numerical Count	സംഖ്യകളുടെ എണ്ണം
-	OK	ശരി
 	One-sided	ഒരു വശത്ത്
 	Open Hyperlink	ഹൈപ്പർലിങ്ക് തുറക്കുക
 	Operation	ക്രിയ
 Options	Editing	തിരുത്തൽ
-	Orange	ഓറഞ്ച്
 	Order	ക്രമം
 	Orientation (degrees)	ദിശ (ഡിഗ്രി)
 	Other:	മറ്റുള്ളത്:
-	Outline	ബാഹ്യരേഖ
-	Output	ഔട്ട്പുട്ട്
 	Output Range:	ഔട്ട്പുട്ട് ശ്രേണി:
 	Output options	ഔട്ട്പുട്ട് ഓപ്ഷനുകൾ
 	Outside Borders	പുറത്തെ അതിരുകൾ
-	Oval	ദീർഘവൃത്തം
 	Over, then down	വശത്തേക്ക്, പിന്നെ താഴേക്ക്
 	Page Break Preview	പേജ് ബ്രേക്ക് പ്രിവ്യൂ
 	Page Breaks	പേജ് ബ്രേക്കുകൾ
@@ -972,17 +815,14 @@ Options	Editing	തിരുത്തൽ
 	Paper Size	കടലാസ് വലുപ്പം
 	Pareto	പാരെറ്റോ
 	Pareto (sorted histogram)	പാരെറ്റോ (അടുക്കിയ ഹിസ്റ്റോഗ്രാം)
-	Password	പാസ്‌വേഡ്
 	Password (optional):	പാസ്‌വേഡ് (നിർബന്ധമല്ല):
 	Password:	പാസ്‌വേഡ്:
 	Paste (⌘V)	ഒട്ടിക്കുക (⌘V)
-	Paste Special	പ്രത്യേക ഒട്ടിക്കൽ
 Paste Special	Add	കൂട്ടുക
 	Paste formulas that refer to the copied cells	പകർത്തിയ സെല്ലുകളെ പരാമർശിക്കുന്ന സൂത്രവാക്യങ്ങൾ ഒട്ടിക്കുക
 	Pen\nBlack	പേന\nകറുപ്പ്
 	Pen\nBlue	പേന\nനീല
 	Pen\nRed	പേന\nചുവപ്പ്
-	Percent	ശതമാനം
 	Percentile	ശതമാനസ്ഥാനം
 	Pick From Drop-down List…	ഡ്രോപ്പ്ഡൗൺ ലിസ്റ്റിൽ നിന്ന് തിരഞ്ഞെടുക്കുക…
 	Pick From List	ലിസ്റ്റിൽ നിന്ന് തിരഞ്ഞെടുക്കുക
@@ -1006,7 +846,6 @@ Paste Special	Add	കൂട്ടുക
 	Print failed: {error}	അച്ചടി പരാജയപ്പെട്ടു: {error}
 	Print job submitted.	അച്ചടി ജോലി സമർപ്പിച്ചു.
 	Print job submitted: {receipt}	അച്ചടി ജോലി സമർപ്പിച്ചു: {receipt}
-	Printer	പ്രിന്റർ
 	Printer default	പ്രിന്ററിന്റെ സ്വതേയുള്ളത്
 	Printer discovery failed.	പ്രിന്ററുകൾ കണ്ടെത്താനായില്ല.
 	Product	ഗുണനഫലം
@@ -1017,7 +856,6 @@ Paste Special	Add	കൂട്ടുക
 	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	വർക്ക്ബുക്കിൽ പരിരക്ഷിക്കുന്നത്: ഘടന (ഷീറ്റുകൾ ചേർക്കാനോ നീക്കാനോ പേരുമാറ്റാനോ മറയ്ക്കാനോ നീക്കം ചെയ്യാനോ കഴിയില്ല).
 	Protect\nSheet	ഷീറ്റ്\nപരിരക്ഷിക്കുക
 	Protection	പരിരക്ഷ
-	Purple	പർപ്പിൾ
 	Python Mode	Python മോഡ്
 	Quarterly Sales Dashboard	ത്രൈമാസ വിൽപ്പന ഡാഷ്ബോർഡ്
 	Radar	റഡാർ
@@ -1026,15 +864,12 @@ Paste Special	Add	കൂട്ടുക
 	Range password:	ശ്രേണിയുടെ പാസ്‌വേഡ്:
 	Ranges that stay editable when the sheet is protected:	ഷീറ്റ് പരിരക്ഷിക്കുമ്പോഴും തിരുത്താവുന്ന ശ്രേണികൾ:
 	Rank and Percentile	റാങ്കും ശതമാനസ്ഥാനവും
-	Recent Colors	അടുത്തിടെ ഉപയോഗിച്ച നിറങ്ങൾ
 	Recently Used	അടുത്തിടെ ഉപയോഗിച്ചവ
 	Recommended Charts	ശുപാർശിത ചാർട്ടുകൾ
 	Record Macro	മാക്രോ റെക്കോർഡ് ചെയ്യുക
 	Recording	റെക്കോർഡ് ചെയ്യുന്നു
 	Recording stopped	റെക്കോർഡിംഗ് നിർത്തി
-	Rectangle	ദീർഘചതുരം
 	Recursion limit exceeded	ആവർത്തന പരിധി കവിഞ്ഞു
-	Red	ചുവപ്പ്
 	Red - Yellow - Green	ചുവപ്പ് - മഞ്ഞ - പച്ച
 	Red Border	ചുവന്ന അതിര്
 	Red Text	ചുവന്ന എഴുത്ത്
@@ -1043,17 +878,13 @@ Paste Special	Add	കൂട്ടുക
 	Refers To	സൂചിപ്പിക്കുന്നത്
 	Refers to cells:	സൂചിപ്പിക്കുന്ന സെല്ലുകൾ:
 	Refers to:	സൂചിപ്പിക്കുന്നത്:
-	Refresh	പുതുക്കുക
 	Refresh printers	പ്രിന്ററുകൾ പുതുക്കുക
 	Regression	റിഗ്രഷൻ
-	Remove	നീക്കം ചെയ്യുക
 	Remove Duplicates	തനിപ്പകർപ്പുകൾ നീക്കം ചെയ്യുക
 	Remove Field	ഫീൽഡ് നീക്കം ചെയ്യുക
 	Remove Hyperlink	ഹൈപ്പർലിങ്ക് നീക്കം ചെയ്യുക
 	Remove the password (Modify)	പാസ്‌വേഡ് നീക്കം ചെയ്യുക (പരിഷ്കരിക്കാൻ)
-	Rename	പേര് മാറ്റുക
 	Rename Sheet	ഷീറ്റിന്റെ പേര് മാറ്റുക
-	Replace	മാറ്റിസ്ഥാപിക്കുക
 	Replace All	എല്ലാം മാറ്റിസ്ഥാപിക്കുക
 	Replace with:	പകരം വയ്ക്കേണ്ടത്:
 	Report Layout	റിപ്പോർട്ട് ലേഔട്ട്
@@ -1065,15 +896,12 @@ Paste Special	Add	കൂട്ടുക
 	Return to the original worksheet to sort, or cancel.	അടുക്കാൻ യഥാർത്ഥ വർക്ക്ഷീറ്റിലേക്ക് മടങ്ങുക, അല്ലെങ്കിൽ റദ്ദാക്കുക.
 	Right Border	വലത് അതിര്
 	Right margin (in):	വലത് മാർജിൻ (ഇഞ്ച്):
-	Rounded Rectangle	വൃത്താകൃതിയിലുള്ള മൂലകളുള്ള ദീർഘചതുരം
 	Row Height	വരിയുടെ ഉയരം
 	Row height (pixels):	വരിയുടെ ഉയരം (പിക്സൽ):
-	Rows	വരികൾ
 	Run\nMacro	മാക്രോ\nപ്രവർത്തിപ്പിക്കുക
 	Sample	മാതൃക
 	Save (⌘S)	സംരക്ഷിക്കുക (⌘S)
 	Save Changes?	മാറ്റങ്ങൾ സംരക്ഷിക്കണോ?
-	Save a Copy	ഒരു പകർപ്പ് സംരക്ഷിക്കുക
 	Save a Copy as Excel Workbook (.xlsx)…	ഒരു പകർപ്പ് Excel വർക്ക്ബുക്കായി (.xlsx) സംരക്ഷിക്കുക…
 	Save a copy as .{format}	ഒരു പകർപ്പ് .{format} ആയി സംരക്ഷിക്കുക
 	Saved macro “{name}” ({steps} step)	മാക്രോ “{name}” സംരക്ഷിച്ചു ({steps} ഘട്ടം)
@@ -1085,14 +913,12 @@ Paste Special	Add	കൂട്ടുക
 	Scope	വ്യാപ്തി
 	Scope (Workbook or sheet name):	വ്യാപ്തി (Workbook അല്ലെങ്കിൽ ഷീറ്റ് പേര്):
 	ScreenTip:	സൂചനാവാക്യം:
-	Search	തിരയുക
 	Search Commands	കമാൻഡുകൾ തിരയുക
 	Search and run any command	ഏത് കമാൻഡും തിരഞ്ഞ് പ്രവർത്തിപ്പിക്കുക
 	Search commands	കമാൻഡുകൾ തിരയുക
 	Search commands (⌘⇧Space)	കമാൻഡുകൾ തിരയുക (⌘⇧Space)
 	Search:	തിരയുക:
 	Seasonality (auto, 0 for none, or a season length):	കാലികത (auto, ഇല്ലെങ്കിൽ 0, അല്ലെങ്കിൽ കാലദൈർഘ്യം):
-	Select	തിരഞ്ഞെടുക്കുക
 	Select All Sheets	എല്ലാ ഷീറ്റുകളും തിരഞ്ഞെടുക്കുക
 	Select Data	ഡാറ്റ തിരഞ്ഞെടുക്കുക
 	Select Data Source	ഡാറ്റ ഉറവിടം തിരഞ്ഞെടുക്കുക
@@ -1115,7 +941,6 @@ Paste Special	Add	കൂട്ടുക
 	Shift cells left	സെല്ലുകൾ ഇടത്തേക്ക് നീക്കുക
 	Shift cells right	സെല്ലുകൾ വലത്തേക്ക് നീക്കുക
 	Shift cells up	സെല്ലുകൾ മുകളിലേക്ക് നീക്കുക
-	Show	കാണിക്കുക
 	Show Formulas (⌃`)	സൂത്രവാക്യങ്ങൾ കാണിക്കുക (⌃`)
 	Show as % of Grand Total	ആകെത്തുകയുടെ % ആയി കാണിക്കുക
 	Show as No Calculation	കണക്കുകൂട്ടലില്ലാതെ കാണിക്കുക
@@ -1162,13 +987,10 @@ Sort	Column	നിര
 	Statistical	സ്ഥിതിവിവരപരം
 	Step value:	ഘട്ട മൂല്യം:
 	Stock	ഓഹരി
-	Stop	നിർത്തുക
 	Stop Recording	റെക്കോർഡിംഗ് നിർത്തുക
 	Stop value:	അവസാന മൂല്യം:
 	Subject to the Constraints:	പാലിക്കേണ്ട നിബന്ധനകൾ:
 	Submitting print job…	അച്ചടി ജോലി സമർപ്പിക്കുന്നു…
-	Subscript	കീഴക്ഷരം
-	Subtract	കുറയ്ക്കുക
 	Suggestions:	നിർദ്ദേശങ്ങൾ:
 	Sum	തുക
 	Summarize by Average	ശരാശരിയായി സംഗ്രഹിക്കുക
@@ -1179,9 +1001,7 @@ Sort	Column	നിര
 	Summarize by Sum	തുകയായി സംഗ്രഹിക്കുക
 	Summary statistics	സംഗ്രഹ സ്ഥിതിവിവരക്കണക്ക്
 	Sunburst	സൺബേഴ്സ്റ്റ്
-	Superscript	മേലക്ഷരം
 	Switch Row/Column	വരി/നിര പരസ്പരം മാറ്റുക
-	Tab	ടാബ്
 	Tab Color	ടാബ് നിറം
 	Table (⌘T)	പട്ടിക (⌘T)
 	Table Styles	പട്ടിക ശൈലികൾ
@@ -1220,7 +1040,6 @@ Text to Columns	Comma	കോമ
 	Too many expansions: infinite loop or need to increase maxExpand setting	വികസനങ്ങൾ വളരെ കൂടുതൽ: അനന്തമായ ലൂപ്പ്, അല്ലെങ്കിൽ maxExpand ക്രമീകരണം കൂട്ടണം
 	Too many math in a row: expected {expected}, but got {got}	ഒരു വരിയിൽ ഗണിതഭാഗങ്ങൾ വളരെ കൂടുതൽ: പ്രതീക്ഷിച്ചത് {expected}, ലഭിച്ചത് {got}
 	Too many tab characters: &	ടാബ് ചിഹ്നങ്ങൾ വളരെ കൂടുതൽ: &
-	Top	മുകളിൽ
 	Top Align	മുകളിൽ വിന്യസിക്കുക
 	Top Border	മുകളിലെ അതിര്
 	Top and Bottom Border	മുകളിലും താഴെയും അതിര്
@@ -1228,16 +1047,13 @@ Text to Columns	Comma	കോമ
 	Top and Thick Bottom Border	മുകളിൽ അതിരും താഴെ കട്ടിയുള്ള അതിരും
 	Top margin (in):	മുകളിലെ മാർജിൻ (ഇഞ്ച്):
 	Top/Bottom Rules	ഉയർന്ന/താഴ്ന്ന മൂല്യ നിയമങ്ങൾ
-	Total	ആകെ
 	Trace Error	പിശകിന്റെ ഉറവിടം കണ്ടെത്തുക
 	Transpose (E)	വരിയും നിരയും മാറ്റുക (E)
 	Treat consecutive delimiters as one	തുടർച്ചയായ വേർതിരിക്കൽ ചിഹ്നങ്ങൾ ഒന്നായി കണക്കാക്കുക
 	Treemap	ട്രീമാപ്പ്
-	Triangle	ത്രികോണം
 	Two-sided printing	ഇരുവശ അച്ചടി
 	Two-sided: long edge	ഇരുവശം: നീളമുള്ള അരിക്
 	Two-sided: short edge	ഇരുവശം: നീളം കുറഞ്ഞ അരിക്
-	Type	തരം
 	Type (custom format code):	തരം (ഫോർമാറ്റ് കോഡ്):
 	Type a command, e.g. freeze, chart, bold…	കമാൻഡ് ടൈപ്പ് ചെയ്യുക, ഉദാ. freeze, chart, bold…
 	Type to filter…	ഫിൽട്ടർ ചെയ്യാൻ ടൈപ്പ് ചെയ്യുക…
@@ -1257,14 +1073,12 @@ Text to Columns	Comma	കോമ
 	Unprotect Sheet	ഷീറ്റ് പരിരക്ഷ നീക്കുക
 	Unprotect Sheet…	ഷീറ്റ് പരിരക്ഷ നീക്കുക…
 	Unprotect Workbook	വർക്ക്ബുക്ക് പരിരക്ഷ നീക്കുക
-	Up	മുകളിലേക്ക്
 	Use AutoFilter	സ്വയം ഫിൽട്ടർ ഉപയോഗിക്കുക
 	Use Relative References	ആപേക്ഷിക റഫറൻസുകൾ ഉപയോഗിക്കുക
 	Use a field's menu to move it between areas:	ഫീൽഡ് ഒരു ഭാഗത്തുനിന്ന് മറ്റൊന്നിലേക്ക് നീക്കാൻ അതിന്റെ മെനു ഉപയോഗിക്കുക:
 	Use a formula to determine which cells to format	ഫോർമാറ്റ് ചെയ്യേണ്ട സെല്ലുകൾ നിശ്ചയിക്കാൻ സൂത്രവാക്യം ഉപയോഗിക്കുക
 	Use function	ഉപയോഗിക്കേണ്ട ഫംഗ്ഷൻ
 	Validation	സാധൂകരണം
-	Value	മൂല്യം
 	Value Of:	ഈ മൂല്യം:
 	Values	മൂല്യങ്ങൾ
 	Values (V)	മൂല്യങ്ങൾ (V)
@@ -1272,17 +1086,12 @@ Text to Columns	Comma	കോമ
 	Values range (blank: second column of the selection):	മൂല്യ ശ്രേണി (ശൂന്യം: തിരഞ്ഞെടുപ്പിലെ രണ്ടാമത്തെ നിര):
 	Variable 1 Range:	ചരം 1 ശ്രേണി:
 	Variable 2 Range:	ചരം 2 ശ്രേണി:
-	Version	പതിപ്പ്
-	Version {version}	പതിപ്പ് {version}
 	Version, contributors and the AI models that helped	പതിപ്പ്, സംഭാവന നൽകിയവർ, സഹായിച്ച AI മോഡലുകൾ
-	Vertical	ലംബം
 	Vertical axis title:	ലംബ അക്ഷത്തിന്റെ ശീർഷകം:
 	Visible cells only	ദൃശ്യമായ സെല്ലുകൾ മാത്രം
-	Warning	മുന്നറിയിപ്പ്
 	Warning Text	മുന്നറിയിപ്പ് എഴുത്ത്
 	Watch\nWindow	വാച്ച്\nവിൻഡോ
 	Waterfall	വെള്ളച്ചാട്ടം
-	Web	വെബ്
 	Weekday	പ്രവൃത്തിദിവസം
 	What-If Analysis	സാധ്യതാ വിശകലനം
 	White - Green	വെള്ള - പച്ച
@@ -1299,8 +1108,6 @@ Text to Columns	Comma	കോമ
 	Yellow Fill with Dark Yellow Text	കടുംമഞ്ഞ എഴുത്തോടെ മഞ്ഞ നിറയ്ക്കൽ
 	Z to A	Z മുതൽ A വരെ
 	Zeros	പൂജ്യങ്ങൾ
-	Zoom In	സൂം കൂട്ടുക
-	Zoom Out	സൂം കുറയ്ക്കുക
 	Zoom to 100%	100%-ലേക്ക് സൂം ചെയ്യുക
 	Zoom to Selection	തിരഞ്ഞെടുപ്പിലേക്ക് സൂം ചെയ്യുക
 	Zoom…	സൂം…

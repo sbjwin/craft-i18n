@@ -11,7 +11,6 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-	Paste	అతికించు
 	Paste Values	విలువలను అతికించు
 	Paste Formulas	సూత్రాలను అతికించు
 	Paste Formatting	ఫార్మాటింగ్ అతికించు
@@ -24,23 +23,18 @@
 	Insert Paste	చొప్పించి అతికించు
 	Format Painter (double-click to keep it on)	ఫార్మాట్ పెయింటర్ (ఆన్‌లో ఉంచడానికి డబుల్-క్లిక్ చేయండి)
 	Double Underline	డబుల్ అండర్‌లైన్
-	Increase Font Size	ఫాంట్ పరిమాణం పెంచు
-	Decrease Font Size	ఫాంట్ పరిమాణం తగ్గించు
 	Wrap Text	టెక్స్ట్‌ను చుట్టు
 	Merge & Center	విలీనం చేసి మధ్యలో ఉంచు
-	Merge Cells	గడులను విలీనం చేయి
 	Merge Across	అడ్డంగా విలీనం చేయి
 	Unmerge Cells	గడుల విలీనం రద్దు చేయి
 	Fill Color	నింపు రంగు
 	Font Color	ఫాంట్ రంగు
-	Borders	అంచులు
 	Top\nAlign	పైకి\nఅమర్చు
 	Middle\nAlign	మధ్యకు\nఅమర్చు
 	Bottom\nAlign	కిందికి\nఅమర్చు
 	Vertical Text	నిలువు టెక్స్ట్
 	Decrease Indent	ఇండెంట్ తగ్గించు
 	Increase Indent	ఇండెంట్ పెంచు
-	Orientation	దిశ
 Page Layout	Orientation	పేజీ దిశ
 	Angle Counterclockwise	అపసవ్య దిశలో కోణం
 	Angle Clockwise	సవ్య దిశలో కోణం
@@ -90,16 +84,13 @@ Page Layout	Orientation	పేజీ దిశ
 	PivotTable	PivotTable
 	Recommended\nCharts	సిఫార్సు చేసిన\nచార్ట్‌లు
 	Pictures	చిత్రాలు
-	Shapes	ఆకారాలు
 	Icons	చిహ్నాలు
 	Text\nBox	టెక్స్ట్\nబాక్స్
-	Comment	వ్యాఖ్య
 	New\nComment	కొత్త\nవ్యాఖ్య
 	New Note	కొత్త గమనిక
 	Show/Hide Note	గమనికను చూపు/దాచు
 	Header &\nFooter	హెడర్ &\nఫుటర్
 	Text to\nColumns	టెక్స్ట్ నుండి\nనిలువు వరుసలు
-	Symbol	గుర్తు
 	Sparklines	స్పార్క్‌లైన్‌లు
 	Checkbox	చెక్‌బాక్స్
 	Insert checkboxes in the selected cells	ఎంచుకున్న గడులలో చెక్‌బాక్స్‌లను చొప్పించు
@@ -119,7 +110,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Sheet Right-to-Left	షీట్ కుడి-నుండి-ఎడమకు
 	Narrow	ఇరుకైన
 	Wide	వెడల్పైన
-	Normal	సాధారణం
 	Custom Margins…	అనుకూల మార్జిన్‌లు…
 	Insert\nFunction	ఫంక్షన్‌ను\nచొప్పించు
 	Name\nManager	పేర్ల\nనిర్వహణ
@@ -136,7 +126,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Calculation\nOptions	గణన\nఎంపికలు
 	Calculate Now	ఇప్పుడే గణించు
 	Calculate Sheet	షీట్‌ను గణించు
-	Automatic	స్వయంచాలకం
 	Automatic Except for Data Tables	డేటా పట్టికలు మినహా స్వయంచాలకం
 	Manual	మాన్యువల్
 	Sort &\nFilter	క్రమపరచు &\nఫిల్టర్
@@ -144,7 +133,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Sort A to Z	A నుండి Z వరకు క్రమపరచు
 	Sort Z to A	Z నుండి A వరకు క్రమపరచు
 	Custom Sort…	అనుకూల క్రమపరచడం…
-	Filter	ఫిల్టర్
 	Reapply	మళ్లీ వర్తింపజేయి
 	Get Data\n(Text/CSV)	డేటాను పొందు\n(టెక్స్ట్/CSV)
 	Remove\nDuplicates	నకిలీలను\nతీసివేయి
@@ -153,8 +141,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Data Validation…	డేటా ధ్రువీకరణ…
 	Circle Invalid Data	చెల్లని డేటాకు వృత్తం గీయి
 	Clear Validation	ధ్రువీకరణను క్లియర్ చేయి
-	Group	సమూహం చేయి
-	Ungroup	సమూహం రద్దు చేయి
 	Show Detail	వివరాలను చూపు
 	Hide Detail	వివరాలను దాచు
 	Subtotal	ఉపమొత్తం
@@ -166,12 +152,9 @@ Page Layout	Orientation	పేజీ దిశ
 	Scenario Manager…	దృశ్యాల నిర్వహణ…
 	Goal Seek…	లక్ష్య శోధన…
 	Forecast\nSheet	అంచనా\nషీట్
-	Spelling	అక్షరక్రమం
 	Check\nAccessibility	యాక్సెసిబిలిటీని\nతనిఖీ చేయి
 	Threaded Comments	థ్రెడ్ వ్యాఖ్యలు
 	Show\nComments	వ్యాఖ్యలను\nచూపు
-	Previous	మునుపటి
-	Next	తదుపరి
 	Previous Comment	మునుపటి వ్యాఖ్య
 	Next Comment	తదుపరి వ్యాఖ్య
 	Show All Notes	అన్ని గమనికలను చూపు
@@ -197,7 +180,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Display theme	ప్రదర్శన థీమ్
 	Animations	యానిమేషన్‌లు
 	Glide the selection outline to the cell you move to instead of jumping there	ఎంపిక అవుట్‌లైన్‌ను ఒక్కసారిగా దూకించకుండా మీరు వెళ్లే గడి వరకు మృదువుగా జరుపు
-	System	సిస్టమ్
 	Interface size	ఇంటర్‌ఫేస్ పరిమాణం
 	Drag to freeze columns	నిలువు వరుసలను స్తంభింపజేయడానికి లాగండి
 	Drag to freeze rows	అడ్డు వరుసలను స్తంభింపజేయడానికి లాగండి
@@ -205,7 +187,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Agent\nControl	ఏజెంట్\nనియంత్రణ
 	Action\nJournal	చర్యల\nజర్నల్
 	About\nGridCraft	GridCraft\nగురించి
-	Share	భాగస్వామ్యం చేయి
 	Add Chart\nElement	చార్ట్ మూలకాన్ని\nజోడించు
 	Change\nChart Type	చార్ట్ రకాన్ని\nమార్చు
 	Switch\nRow/Column	అడ్డు/నిలువు వరుస\nమార్చు
@@ -236,8 +217,6 @@ Page Layout	Orientation	పేజీ దిశ
 	Icon Sets	చిహ్న సమితులు
 	Page Layout	పేజీ లేఅవుట్
 	Formulas	సూత్రాలు
-	Data	డేటా
-	Automate	ఆటోమేషన్
 	Table Design	పట్టిక రూపకల్పన
 	Chart Design	చార్ట్ రూపకల్పన
 	Enter	నమోదు
@@ -270,18 +249,13 @@ Sheet Options	View	చూపించు
 	Page Number	పేజీ సంఖ్య
 	Number of Pages	పేజీల సంఖ్య
 	Current Date	ప్రస్తుత తేదీ
-	Current Time	ప్రస్తుత సమయం
 	File Path	ఫైల్ మార్గం
 	Sheet Name	షీట్ పేరు
 	Go to Header	హెడర్‌కు వెళ్లు
 	Different First Page	మొదటి పేజీ భిన్నంగా
 	Different Odd & Even Pages	బేసి & సరి పేజీలు భిన్నంగా
 	Go to Footer	ఫుటర్‌కు వెళ్లు
-	Ruler	రూలర్
 	Back	వెనుకకు
-	New	కొత్తది
-	Info	సమాచారం
-	Save As	ఇలా సేవ్ చేయి
 	Blank workbook	ఖాళీ వర్క్‌బుక్
 	Recent	ఇటీవలివి
 	No recent workbooks yet.	ఇంకా ఇటీవలి వర్క్‌బుక్‌లు ఏవీ లేవు.
@@ -291,7 +265,6 @@ Sheet Options	View	చూపించు
 	Protect Workbook	వర్క్‌బుక్‌ను రక్షించు
 	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	షీట్ నిర్మాణం లాక్ చేయబడింది: షీట్‌లను జోడించడం, తరలించడం, పేరు మార్చడం లేదా తొలగించడం సాధ్యం కాదు.
 	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	షీట్‌లను జోడించకుండా, తరలించకుండా, పేరు మార్చకుండా లేదా తొలగించకుండా షీట్ నిర్మాణాన్ని లాక్ చేయండి.
-	Properties	లక్షణాలు
 	No workbook is open.	ఏ వర్క్‌బుక్ తెరిచి లేదు.
 	Save as type	ఫైల్ రకం
 	Excel Workbook (*.xlsx)	Excel వర్క్‌బుక్ (*.xlsx)
@@ -304,7 +277,6 @@ Sheet Options	View	చూపించు
 	Print Entire Workbook	మొత్తం వర్క్‌బుక్‌ను ముద్రించు
 	Fit Sheet on One Page	షీట్‌ను ఒక పేజీలో అమర్చు
 	Page Setup…	పేజీ సెటప్…
-	Page {page} of {pages}	పేజీ {page} / {pages}
 	Nothing to print.	ముద్రించడానికి ఏమీ లేదు.
 	Create PDF	PDF సృష్టించు
 	Save the sheet as a PDF document that keeps its page layout.	షీట్‌ను దాని పేజీ లేఅవుట్‌ను నిలుపుకునే PDF పత్రంగా సేవ్ చేయండి.
@@ -326,7 +298,6 @@ Options	Save	సేవ్
 	Bottom Margin	దిగువ మార్జిన్
 	Header Margin	హెడర్ మార్జిన్
 	Footer Margin	ఫుటర్ మార్జిన్
-	Not available	అందుబాటులో లేదు
 	Just now	ఇప్పుడే
 	Yesterday	నిన్న
 	{n} days ago	{n} రోజుల క్రితం
@@ -355,7 +326,6 @@ Header Menu	Insert	చొప్పించు
 	Python Mode	Python మోడ్
 	Name Box	పేరు పెట్టె
 	Cell Editor	గడి ఎడిటర్
-	Font Size	ఫాంట్ పరిమాణం
 	First slice angle	మొదటి ముక్క కోణం
 	Doughnut hole size	డోనట్ రంధ్రం పరిమాణం
 	Pareto	పారెటో
@@ -365,10 +335,8 @@ Header Menu	Insert	చొప్పించు
 	Scale with Document	పత్రంతో పాటు స్కేల్ చేయి
 	Align with Page Margins	పేజీ మార్జిన్‌లకు అమర్చు
 	Restore Down	మునుపటి పరిమాణానికి తగ్గించు
-	Exit	నిష్క్రమించు
 	More entries not shown	మరిన్ని నమోదులు చూపబడలేదు
 	Print Selection	ఎంచుకున్నవి ముద్రించు
-	Don't Save	సేవ్ చేయవద్దు
 	Show password	పాస్‌వర్డ్‌ను చూపు
 	Start a new workbook	కొత్త వర్క్‌బుక్‌ను ప్రారంభించు
 	Household Budget	ఇంటి బడ్జెట్
@@ -391,7 +359,6 @@ Header Menu	Insert	చొప్పించు
 	Unprotect Workbook	వర్క్‌బుక్ రక్షణను తీసివేయి
 	Unprotect Sheet	షీట్ రక్షణను తీసివేయి
 	Unhide	చూపు
-	Paste Special	ప్రత్యేక అతికింపు
 	Series	శ్రేణి
 	New Comment	కొత్త వ్యాఖ్య
 	Insert Hyperlink	హైపర్‌లింక్‌ను చొప్పించు
@@ -406,7 +373,6 @@ Header Menu	Insert	చొప్పించు
 	Edit Name	పేరును సవరించు
 	New Name	కొత్త పేరు
 	Format Cells	గడులను ఫార్మాట్ చేయి
-	Find and Replace	కనుగొని భర్తీ చేయి
 	Go To	వెళ్లు
 	Insert Calculated Field	గణిత ఫీల్డ్‌ను చొప్పించు
 	Go To Special	ప్రత్యేక గడులకు వెళ్లు
@@ -424,7 +390,6 @@ Header Menu	Insert	చొప్పించు
 	Place Picture in Cell	చిత్రాన్ని గడిలో ఉంచు
 	Place Picture over Cells	చిత్రాన్ని గడులపై ఉంచు
 	Pick From List	జాబితా నుండి ఎంచుకో
-	Save a Copy	కాపీని సేవ్ చేయి
 	Save Changes?	మార్పులను సేవ్ చేయాలా?
 	Shift cells right	గడులను కుడికి జరుపు
 	Shift cells down	గడులను కిందికి జరుపు
@@ -452,7 +417,6 @@ Header Menu	Insert	చొప్పించు
 	No ranges yet.	ఇంకా పరిధులు ఏవీ లేవు.
 	Ranges that stay editable when the sheet is protected:	షీట్ రక్షణలో ఉన్నప్పుడు కూడా సవరించగల పరిధులు:
 	Action	చర్య
-	Modify	సవరించు
 	Unlock with password	పాస్‌వర్డ్‌తో అన్‌లాక్ చేయి
 	Title:	శీర్షిక:
 	Refers to cells:	సూచించే గడులు:
@@ -473,15 +437,10 @@ Header Menu	Insert	చొప్పించు
 	Values and number formats	విలువలు మరియు సంఖ్యా ఫార్మాట్‌లు
 	Operation	గణిత క్రియ
 Paste Special	Add	కూడు
-	Subtract	తీసివేయి
-	Multiply	గుణించు
-	Divide	భాగించు
 	Skip blanks	ఖాళీలను దాటవేయి
 	Transpose (E)	స్థానమార్పిడి (E)
 	Series in	శ్రేణి ఉండే చోటు
-	Columns	నిలువు వరుసలు
 	Rows	అడ్డు వరుసలు
-	Linear	లీనియర్
 	Growth	వృద్ధి
 	Date unit	తేదీ యూనిట్
 	Day	రోజు
@@ -508,14 +467,12 @@ Paste Special	Add	కూడు
 	Page order	పేజీ క్రమం
 	Down, then over	కిందికి, తర్వాత పక్కకు
 	Over, then down	పక్కకు, తర్వాత కిందికి
-	Tab	ట్యాబ్
 	Semicolon	సెమికోలన్
 	Comma	కామా
 Text to Columns	Comma	కామా
 	Space	స్పేస్
 	Other:	ఇతరం:
 	Treat consecutive delimiters as one	వరుసగా ఉన్న విభాజకాలను ఒకటిగా పరిగణించు
-	Destination:	గమ్యం:
 	My data has headers	నా డేటాకు హెడర్‌లు ఉన్నాయి
 	Columns (blank = all, e.g. A,C):	నిలువు వరుసలు (ఖాళీ = అన్నీ, ఉదా. A,C):
 	Timeline range (blank: first column of the selection):	కాలక్రమ పరిధి (ఖాళీ: ఎంపికలోని మొదటి నిలువు వరుస):
@@ -524,14 +481,11 @@ Text to Columns	Comma	కామా
 	Confidence level (%):	విశ్వాస స్థాయి (%):
 	Seasonality (auto, 0 for none, or a season length):	కాలానుగుణత (auto, ఏదీ వద్దంటే 0, లేదా సీజన్ పొడవు):
 	Fill missing points using	లేని పాయింట్‌లను నింపే విధానం
-	Interpolation	అంతర్వేశనం
 	Zeros	సున్నాలు
 	Aggregate duplicates using	నకిలీలను సమీకరించే విధానం
-	Average	సగటు
 	Count	లెక్కింపు
 	CountA	CountA
 	Max	గరిష్ఠం
-	Median	మధ్యగతం
 	Min	కనిష్ఠం
 	Sum	మొత్తం
 	Product	లబ్ధం
@@ -566,8 +520,6 @@ Text to Columns	Comma	కామా
 	In-cell dropdown	గడిలో డ్రాప్‌డౌన్
 	Input message:	ఇన్‌పుట్ సందేశం:
 	Error style	లోపం శైలి
-	Stop	ఆపు
-	Warning	హెచ్చరిక
 	Information	సమాచారం
 	Error message:	లోపం సందేశం:
 	Format cells that are (value):	ఇలా ఉన్న గడులను ఫార్మాట్ చేయి (విలువ):
@@ -592,7 +544,6 @@ Text to Columns	Comma	కామా
 	Red Text	ఎరుపు టెక్స్ట్
 	Red Border	ఎరుపు అంచు
 	Formula:	సూత్రం:
-	Select	ఎంచుకో
 	Blanks	ఖాళీలు
 	Errors	లోపాలు
 	Numbers	సంఖ్యలు
@@ -608,15 +559,11 @@ Text to Columns	Comma	కామా
 	Description (optional):	వివరణ (ఐచ్ఛికం):
 	Fits inside the selected cell and moves with its content.	ఎంచుకున్న గడిలో సరిపోతుంది, దానిలోని కంటెంట్‌తో పాటు కదులుతుంది.
 	Choose a PNG or JPEG no larger than 16 MB.	16 MB మించని PNG లేదా JPEGని ఎంచుకోండి.
-	Version {version}	వెర్షన్ {version}
 	This workbook has no scripts or macros.	ఈ వర్క్‌బుక్‌లో స్క్రిప్ట్‌లు లేదా మాక్రోలు లేవు.
 	(unnamed)	(పేరు లేదు)
 	— VBA project (preserved, not run)	— VBA ప్రాజెక్ట్ (భద్రపరచబడింది, అమలు చేయబడదు)
 	— 1 step	— 1 దశ
 	— {steps} steps	— {steps} దశలు
-	Alignment	అమరిక
-	Font	ఫాంట్
-	Border	అంచు
 Format Cells	Fill	నింపడం
 	Protection	రక్షణ
 	Sample	నమూనా
@@ -631,8 +578,6 @@ Format Cells	Fill	నింపడం
 	Double	డబుల్
 	Single Accounting	సింగిల్ అకౌంటింగ్
 	Double Accounting	డబుల్ అకౌంటింగ్
-	Superscript	సూపర్‌స్క్రిప్ట్
-	Subscript	సబ్‌స్క్రిప్ట్
 	Diagonal ↘	వికర్ణం ↘
 	Diagonal ↗	వికర్ణం ↗
 	none	ఏదీ లేదు
@@ -643,7 +588,6 @@ Format Cells	Fill	నింపడం
 	dotted	చుక్కలు
 	double	డబుల్
 	Background Color:	నేపథ్యం రంగు:
-	Hidden	దాచబడింది
 	Search:	శోధన:
 	e.g. lookup, average, date	ఉదా. lookup, average, date
 	Date & Time	తేదీ & సమయం
@@ -652,10 +596,8 @@ Format Cells	Fill	నింపడం
 	Statistical	గణాంక
 	Engineering	ఇంజనీరింగ్
 	Database	డేటాబేస్
-	Web	వెబ్
 	Cube	క్యూబ్
 	Add-in and Automation	యాడ్-ఇన్ మరియు ఆటోమేషన్
-	Find	కనుగొను
 	Find what:	కనుగొనాల్సినది:
 	Replace with:	దీనితో భర్తీ చేయి:
 	Match case	పెద్ద, చిన్న అక్షరాలను సరిపోల్చు
@@ -663,7 +605,6 @@ Format Cells	Fill	నింపడం
 	Within workbook	వర్క్‌బుక్ లోపల
 	Replace All	అన్నీ భర్తీ చేయి
 	Find All	అన్నీ కనుగొను
-	Find Next	తదుపరిది కనుగొను
 	All done. We made {count} replacements.	పూర్తయింది. చేసిన భర్తీలు: {count}.
 	{count} cell(s) found	కనుగొన్న గడులు: {count}
 	Reference:	సూచన:
@@ -678,8 +619,6 @@ Format Cells	Fill	నింపడం
 	Add Level	స్థాయిని జోడించు
 	Delete Level	స్థాయిని తొలగించు
 	Copy Level	స్థాయిని కాపీ చేయి
-	Move Up	పైకి జరుపు
-	Move Down	కిందికి జరుపు
 	Order	క్రమం
 	Sort On	క్రమపరిచే ఆధారం
 Sort	Column	నిలువు వరుస
@@ -688,8 +627,6 @@ Sort	Column	నిలువు వరుస
 	Largest to Smallest	పెద్దది నుండి చిన్నది
 	Close the Sort dialog before switching or changing worksheets.	వర్క్‌షీట్‌లను మార్చే లేదా సవరించే ముందు క్రమపరిచే డైలాగ్‌ను మూసివేయండి.
 	Return to the original worksheet to sort, or cancel.	క్రమపరచడానికి అసలు వర్క్‌షీట్‌కు తిరిగి వెళ్లండి లేదా రద్దు చేయండి.
-	New…	కొత్తది…
-	Value	విలువ
 	Refers To	సూచించేది
 	Scope	వర్తించే చోటు
 	Workbook	వర్క్‌బుక్
@@ -714,7 +651,6 @@ Sort	Column	నిలువు వరుస
 	Scatter	స్కాటర్
 	Scatter with Lines	లైన్‌లతో స్కాటర్
 	Radar	రాడార్
-	Histogram	హిస్టోగ్రామ్
 	Waterfall	వాటర్‌ఫాల్
 	Funnel	ఫనెల్
 	Combo	కాంబో
@@ -786,13 +722,8 @@ Sort	Column	నిలువు వరుస
 	Suggestions:	సూచనలు:
 	(No suggestions)	(సూచనలు లేవు)
 	Ignore Once	ఈసారి విస్మరించు
-	Add to Dictionary	నిఘంటువుకు జోడించు
-	Change	మార్చు
-	Change All	అన్నీ మార్చు
 	$ English (United States)	$ ఇంగ్లీష్ (యునైటెడ్ స్టేట్స్)
 	Add Chart Element	చార్ట్ మూలకాన్ని జోడించు
-	Align Left	ఎడమకు అమర్చు
-	Align Right	కుడికి అమర్చు
 	Bottom Align	కిందికి అమర్చు
 	Calculate Now (F9)	ఇప్పుడే గణించు (F9)
 	Calculate Sheet (⇧F9)	షీట్‌ను గణించు (⇧F9)
@@ -810,8 +741,6 @@ Sort	Column	నిలువు వరుస
 	Delete Comment	వ్యాఖ్యను తొలగించు
 	Delete Sheet	షీట్‌ను తొలగించు
 	Delete chart	చార్ట్‌ను తొలగించు
-	Delete…	తొలగించు…
-	Down	కిందికి
 	Edit chart title	చార్ట్ శీర్షికను సవరించు
 	Erase ink strokes	ఇంక్ గీతలను చెరిపివేయండి
 	Every command run in this session (replayable)	ఈ సెషన్‌లో అమలు చేసిన ప్రతి కమాండ్ (మళ్లీ అమలు చేయవచ్చు)
@@ -822,7 +751,6 @@ Sort	Column	నిలువు వరుస
 	Forecast end (date or number; blank: a third of the history):	అంచనా ముగింపు (తేదీ లేదా సంఖ్య; ఖాళీ: చరిత్రలో మూడో వంతు):
 	Format Chart pane	చార్ట్ ఫార్మాట్ పేన్
 	Format as Table	పట్టికగా ఫార్మాట్ చేయి
-	Hide	దాచు
 	Hide Sheet	షీట్‌ను దాచు
 	Hierarchy & more	క్రమానుగతం & మరిన్ని
 	Highlighter	హైలైటర్
@@ -873,8 +801,6 @@ Sort	Column	నిలువు వరుస
 	Unhide Sheet…	షీట్‌ను చూపు…
 	Version, contributors and the AI models that helped	వెర్షన్, సహకారులు మరియు సహాయపడిన AI మోడల్‌లు
 	What-If Analysis	ఒకవేళ అయితే విశ్లేషణ
-	Zoom In	జూమ్ పెంచు
-	Zoom Out	జూమ్ తగ్గించు
 	Zoom to 100%	100%కు జూమ్ చేయి
 	Zoom to Selection	ఎంపికకు జూమ్ చేయి
 	Zoom…	జూమ్…
@@ -882,7 +808,6 @@ Sort	Column	నిలువు వరుస
 	¥ Japanese	¥ జపనీస్
 	€ Euro	€ యూరో
 Tab	Insert	చొప్పించు
-	AutoSave	ఆటో సేవ్
 	Insert\nSlicer	స్లైసర్‌ను\nచొప్పించు
 	Pen\nBlack	పెన్\nనలుపు
 	Pen\nBlue	పెన్\nనీలం
@@ -902,7 +827,6 @@ Tab	Insert	చొప్పించు
 	Move to Row Labels	అడ్డు వరుస లేబుల్‌లకు తరలించు
 	Move to Values	విలువలకు తరలించు
 	PivotTable Fields	PivotTable ఫీల్డ్‌లు
-	Refresh	రిఫ్రెష్ చేయి
 	Remove Field	ఫీల్డ్‌ను తీసివేయి
 	Report Layout	నివేదిక లేఅవుట్
 	Show as % of Grand Total	సర్వ మొత్తంలో %గా చూపు
@@ -923,16 +847,13 @@ Tab	Insert	చొప్పించు
 	Source:	మూలం:
 	End date:	ముగింపు తేదీ:
 	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	వర్క్‌బుక్‌లో రక్షించాల్సినది: నిర్మాణం (షీట్‌లను జోడించడం, తరలించడం, పేరు మార్చడం, దాచడం లేదా తొలగించడం సాధ్యం కాదు).
-	Printer	ప్రింటర్
 	Select a printer	ప్రింటర్‌ను ఎంచుకోండి
 	Refresh printers	ప్రింటర్‌లను రిఫ్రెష్ చేయి
-	Copies	కాపీలు
 	Two-sided printing	రెండు వైపులా ముద్రణ
 	Printer default	ప్రింటర్ డిఫాల్ట్
 	One-sided	ఒక వైపు
 	Two-sided: long edge	రెండు వైపులా: పొడవైన అంచు
 	Two-sided: short edge	రెండు వైపులా: పొట్టి అంచు
-	Grayscale	గ్రేస్కేల్
 	Finding printers…	ప్రింటర్‌లను కనుగొంటోంది…
 	No printers found. Configure a system printer or export a PDF.	ప్రింటర్‌లు ఏవీ కనబడలేదు. సిస్టమ్ ప్రింటర్‌ను సెటప్ చేయండి లేదా PDFను ఎగుమతి చేయండి.
 	Printer discovery failed.	ప్రింటర్‌లను కనుగొనడం విఫలమైంది.
@@ -942,7 +863,6 @@ Tab	Insert	చొప్పించు
 	Print failed: {error}	ముద్రణ విఫలమైంది: {error}
 	Print failed: the printing worker stopped.	ముద్రణ విఫలమైంది: ముద్రణ ప్రక్రియ ఆగిపోయింది.
 Options	Editing	సవరించడం
-	Duplicate	నకలు చేయి
 	Product Information	ఉత్పత్తి సమాచారం
 	Tab Color	ట్యాబ్ రంగు
 	Select All Sheets	అన్ని షీట్‌లను ఎంచుకో
@@ -954,7 +874,6 @@ Options	Editing	సవరించడం
 	AutoSave: save after every change (workbooks saved to a file)	ఆటో సేవ్: ప్రతి మార్పు తర్వాత సేవ్ చేయి (ఫైల్‌కు సేవ్ చేసిన వర్క్‌బుక్‌లు)
 	Licence	లైసెన్స్
 	Account	ఖాతా
-	No Color	రంగు లేదు
 	Move or Copy…	తరలించు లేదా కాపీ చేయి…
 	Number Stored as Text	టెక్స్ట్‌గా నిల్వ చేసిన సంఖ్య
 	Select Data…	డేటాను ఎంచుకో…
@@ -1087,7 +1006,6 @@ Options	Editing	సవరించడం
 	3-Color Scale	3-రంగుల స్కేల్
 	Lowest value	అత్యల్ప విలువ
 	Highest value	అత్యధిక విలువ
-	Percent	శాతం
 	Percentile	శతాంశం
 	Formula	సూత్రం
 	More Rules…	మరిన్ని నియమాలు…
@@ -1114,7 +1032,6 @@ Options	Editing	సవరించడం
 	Table (⌘T)	పట్టిక (⌘T)
 	Undo (⌘Z)	రద్దు చేయి (⌘Z)
 	New Workbook	కొత్త వర్క్‌బుక్
-	Save As…	ఇలా సేవ్ చేయి…
 	Export as PDF…	PDFగా ఎగుమతి చేయి…
 	Save a Copy as Excel Workbook (.xlsx)…	Excel వర్క్‌బుక్ (.xlsx)గా కాపీని సేవ్ చేయి…
 	Export as CSV…	CSVగా ఎగుమతి చేయి…
@@ -1147,7 +1064,6 @@ Options	Editing	సవరించడం
 	A Date Occurring…	ఈ కాలంలోని తేదీ…
 	Duplicate Values…	నకిలీ విలువలు…
 	Top/Bottom Rules	అగ్ర/దిగువ నియమాలు
-	Light Blue	లేత నీలం
 	Green - Yellow - Red	ఆకుపచ్చ - పసుపు - ఎరుపు
 	Red - Yellow - Green	ఎరుపు - పసుపు - ఆకుపచ్చ
 	Green - White - Red	ఆకుపచ్చ - తెలుపు - ఎరుపు
@@ -1165,7 +1081,6 @@ Options	Editing	సవరించడం
 	Manage Rules…	నియమాలను నిర్వహించు…
 	Good, Bad and Neutral	మంచి, చెడు మరియు తటస్థం
 	Bad	చెడు
-	Good	మంచి
 	Neutral	తటస్థం
 	Data and Model	డేటా మరియు మోడల్
 	Calculation	గణన
@@ -1186,8 +1101,6 @@ Options	Editing	సవరించడం
 	Currency [0]	కరెన్సీ [0]
 	Place in Cell	గడిలో ఉంచు
 	Place over Cells	గడులపై ఉంచు
-	Rounded Rectangle	గుండ్రని మూలల దీర్ఘచతురస్రం
-	Triangle	త్రిభుజం
 	Column	కాలమ్
 	Win/Loss	గెలుపు/ఓటమి
 	Type to filter…	ఫిల్టర్ చేయడానికి టైప్ చేయండి…
@@ -1217,7 +1130,6 @@ Options	Editing	సవరించడం
 	Accent4	యాక్సెంట్4
 	Accent5	యాక్సెంట్5
 	Accent6	యాక్సెంట్6
-	Recent Colors	ఇటీవలి రంగులు
 	More Colors…	మరిన్ని రంగులు…
 	Hex	హెక్స్
 	Page Break Preview	పేజీ విరామ ప్రివ్యూ
@@ -1226,7 +1138,6 @@ Options	Editing	సవరించడం
 	Treemap	ట్రీమ్యాప్
 	Sunburst	సన్‌బర్స్ట్
 	Stock	స్టాక్
-	Bar	బార్
 	Drag to fill cells. Drag from inside a cell to select a range.	గడులను నింపడానికి లాగండి. పరిధిని ఎంచుకోవడానికి గడి లోపలి నుండి లాగండి.
 	Highlight the active cell's row	సక్రియ గడి ఉన్న అడ్డు వరుసను హైలైట్ చేయి
 	Display options for this workbook	ఈ వర్క్‌బుక్ ప్రదర్శన ఎంపికలు

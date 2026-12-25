@@ -153,7 +153,6 @@ Header Menu	Insert	प्रविष्ट करें
 	Calculation\nOptions	गणना\nविकल्प
 	Calculate Now	अभी गणना करें
 	Calculate Sheet	शीट की गणना करें
-	Automatic	स्वचालित
 	Automatic Except for Data Tables	डेटा तालिकाओं को छोड़कर स्वचालित
 	Manual	मैन्युअल
 	Sort &\nFilter	क्रमबद्ध और\nफ़िल्टर करें
@@ -248,7 +247,6 @@ Header Menu	Insert	प्रविष्ट करें
 	Icon Sets	आइकन सेट
 	Page Layout	पृष्ठ लेआउट
 	Formulas	सूत्र
-	Data	डेटा
 	Automate	स्वचालन
 	Table Design	तालिका डिज़ाइन
 	Chart Design	चार्ट डिज़ाइन
@@ -577,7 +575,6 @@ Text to Columns	Comma	अल्पविराम
 	— VBA project (preserved, not run)	— VBA प्रोजेक्ट (सुरक्षित रखा गया, चलाया नहीं जाता)
 	— 1 step	— 1 चरण
 	— {steps} steps	— {steps} चरण
-	Border	बॉर्डर
 Format Cells	Fill	फ़िल
 	Protection	सुरक्षा
 	Sample	नमूना
@@ -602,7 +599,6 @@ Format Cells	Fill	फ़िल
 	dotted	बिंदुओं वाला
 	double	दोहरा
 	Background Color:	पृष्ठभूमि रंग:
-	Hidden	छिपा हुआ
 	Search:	खोजें:
 	e.g. lookup, average, date	जैसे lookup, average, date
 	Date & Time	दिनांक और समय
@@ -613,7 +609,6 @@ Format Cells	Fill	फ़िल
 	Database	डेटाबेस
 	Cube	क्यूब
 	Add-in and Automation	ऐड-इन और स्वचालन
-	Find	खोजें
 	Find what:	क्या खोजें:
 	Replace with:	इससे बदलें:
 	Match case	अक्षरों का केस मिलाएँ
@@ -621,7 +616,6 @@ Format Cells	Fill	फ़िल
 	Within workbook	पूरी वर्कबुक में
 	Replace All	सभी बदलें
 	Find All	सभी खोजें
-	Find Next	अगला खोजें
 	All done. We made {count} replacements.	हो गया। कुल बदलाव: {count}।
 	{count} cell(s) found	{count} सेल मिले
 	Reference:	संदर्भ:
@@ -668,7 +662,6 @@ Sort	Column	कॉलम
 	Scatter	स्कैटर
 	Scatter with Lines	रेखाओं वाला स्कैटर
 	Radar	रडार
-	Histogram	हिस्टोग्राम
 	Waterfall	वॉटरफ़ॉल
 	Funnel	फ़नल
 	Combo	कॉम्बो
@@ -740,8 +733,6 @@ Sort	Column	कॉलम
 	Suggestions:	सुझाव:
 	(No suggestions)	(कोई सुझाव नहीं)
 	Ignore Once	एक बार अनदेखा करें
-	Add to Dictionary	शब्दकोश में जोड़ें
-	Change All	सभी बदलें
 	$ English (United States)	$ अंग्रेज़ी (संयुक्त राज्य अमेरिका)
 	Add Chart Element	चार्ट तत्व जोड़ें
 	Align Left	बाएँ संरेखित करें
@@ -764,7 +755,6 @@ Sort	Column	कॉलम
 	Delete Sheet	शीट हटाएँ
 	Delete chart	चार्ट हटाएँ
 	Delete…	हटाएँ…
-	Down	नीचे
 	Edit chart title	चार्ट शीर्षक एडिट करें
 	Erase ink strokes	इंक स्ट्रोक मिटाएँ
 	Every command run in this session (replayable)	इस सत्र में चलाई गई हर कमांड (दोबारा चलाई जा सकती है)
@@ -775,7 +765,6 @@ Sort	Column	कॉलम
 	Forecast end (date or number; blank: a third of the history):	पूर्वानुमान का अंत (दिनांक या संख्या; खाली: पिछले डेटा का एक तिहाई):
 	Format Chart pane	चार्ट फ़ॉर्मेट फलक
 	Format as Table	तालिका के रूप में फ़ॉर्मेट करें
-	Hide	छिपाएँ
 	Hide Sheet	शीट छिपाएँ
 	Hierarchy & more	पदानुक्रम और अन्य
 	Highlighter	हाइलाइटर
@@ -875,7 +864,6 @@ Tab	Insert	प्रविष्ट करें
 	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	वर्कबुक में यह सुरक्षित करें: संरचना (शीट को जोड़ा, खिसकाया, छिपाया या हटाया नहीं जा सकता, न ही उसका नाम बदला जा सकता है)।
 	Select a printer	एक प्रिंटर चुनें
 	Refresh printers	प्रिंटर रीफ़्रेश करें
-	Copies	प्रतियाँ
 	Two-sided printing	दोनों तरफ़ प्रिंटिंग
 	Printer default	प्रिंटर डिफ़ॉल्ट
 	One-sided	एक-तरफ़ा
@@ -1108,7 +1096,6 @@ Options	Editing	एडिटिंग
 	Manage Rules…	नियम प्रबंधित करें…
 	Good, Bad and Neutral	अच्छा, बुरा और तटस्थ
 	Bad	बुरा
-	Good	अच्छा
 	Neutral	तटस्थ
 	Data and Model	डेटा और मॉडल
 	Calculation	गणना
@@ -1166,7 +1153,6 @@ Options	Editing	एडिटिंग
 	Treemap	ट्रीमैप
 	Sunburst	सनबर्स्ट
 	Stock	स्टॉक
-	Bar	बार
 	Drag to fill cells. Drag from inside a cell to select a range.	सेल भरने के लिए ड्रैग करें। रेंज चुनने के लिए सेल के अंदर से ड्रैग करें।
 	Highlight the active cell's row	सक्रिय सेल की पंक्ति हाइलाइट करें
 	+ Add Level	+ स्तर जोड़ें
